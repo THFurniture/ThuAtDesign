@@ -1,0 +1,2084 @@
+# THU Watson image inventory
+
+The audit covers the six site repositories. It checks local images used by routes, CSS, metadata, and generated asset paths in project, product, artist, gallery, and swatch data. Root-level favicons are treated as browser assets when the site has no explicit icon.
+
+Images for unpublished THU Luxury Homes galleries remain in their existing project folders so the project data and social preview generator can use them. Some project photos in the Not shown folder appear on other pages and are counted as in use.
+
+| Site | In use | Generation inputs | Retained project assets | Documentation and references | Archived unused |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Happy Wall Gallery |163 |60 |0 |1 |1 |
+| THU at Design |3 |0 |0 |0 |2 |
+| THU Design Projects |247 |0 |0 |0 |5 |
+| THU Edition |545 |0 |0 |4 |382 |
+| THU Furniture |188 |0 |0 |0 |1 |
+| THU Luxury Homes |215 |23 |168 |0 |0 |
+
+Paths below are relative to each repository.
+
+## Happy Wall Gallery
+
+### Used by the site (163)
+
+- `public/ART/MARZI ART/MARZI-Photoroom.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-01.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-02.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-03.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-04.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-05.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-06.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-07.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-08.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-09.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-10.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-11.webp`
+- `public/ART/MARZI ART/environments/marzi-environment-12.webp`
+- `public/ART/MARZI ART/marzi-diptych-terraced-horizon.webp`
+- `public/ART/MARZI ART/marzi-gold-botanical-canopy.webp`
+- `public/ART/MARZI ART/marzi-gold-burst.webp`
+- `public/ART/MARZI ART/marzi-gold-floral-study.webp`
+- `public/ART/MARZI ART/marzi-gold-orbit-relief.webp`
+- `public/ART/MARZI ART/marzi-gold-silver-textured-field.webp`
+- `public/ART/MARZI ART/marzi-layered-earth-fracture.webp`
+- `public/ART/MARZI ART/marzi-minimal-texture-arc.webp`
+- `public/ART/MARZI ART/marzi-muted-skyline-texture.webp`
+- `public/ART/MARZI ART/marzi-silver-gold-current.webp`
+- `public/ART/MARZI ART/marzi-soft-mountain-relief.webp`
+- `public/ART/MARZI ART/marzi-textured-coastal-waves.webp`
+- `public/ART/NASER ART/NASER-Photoroom.webp`
+- `public/ART/NASER ART/environments/naser-environment-01.webp`
+- `public/ART/NASER ART/environments/naser-environment-02.webp`
+- `public/ART/NASER ART/environments/naser-environment-03.webp`
+- `public/ART/NASER ART/environments/naser-environment-04.webp`
+- `public/ART/NASER ART/environments/naser-environment-05.webp`
+- `public/ART/NASER ART/environments/naser-environment-06.webp`
+- `public/ART/NASER ART/environments/naser-environment-07.webp`
+- `public/ART/NASER ART/environments/naser-environment-08.webp`
+- `public/ART/NASER ART/mirror-01-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-02-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-03-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-04-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-05-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-06-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-07-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-08-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-11-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-12-centered-1x1.webp`
+- `public/ART/NASER ART/mirror-13-centered-1x1.webp`
+- `public/ART/NASER ART/naser-blue-glass-panel-suite.webp`
+- `public/ART/NASER ART/naser-blue-gold-panel-suite.webp`
+- `public/ART/NASER ART/naser-blue-relief-sculpture.webp`
+- `public/ART/NASER ART/naser-blue-smoke-vertical.webp`
+- `public/ART/NASER ART/naser-etched-glass-screen.webp`
+- `public/ART/NASER ART/naser-gold-blue-hanging-panels.webp`
+- `public/ART/NASER ART/naser-neutral-red-diptych.webp`
+- `public/ART/NASER ART/naser-photoroom-art.webp`
+- `public/ART/NOEMI ART/NOEMI-Photoroom.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-01.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-02.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-03.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-04.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-05.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-06.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-07.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-08.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-09.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-10.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-11.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-12.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-13.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-14.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-15.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-16.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-17.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-18.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-19.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-20.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-21.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-22.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-23.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-24.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-25.webp`
+- `public/ART/NOEMI ART/environments/noemi-environment-26.webp`
+- `public/ART/NOEMI ART/noemi-aqua-gold-diptych.webp`
+- `public/ART/NOEMI ART/noemi-aqua-gold-panel-suite.webp`
+- `public/ART/NOEMI ART/noemi-aqua-wave-texture.webp`
+- `public/ART/NOEMI ART/noemi-black-branch-study.webp`
+- `public/ART/NOEMI ART/noemi-black-gold-contour.webp`
+- `public/ART/NOEMI ART/noemi-blue-gold-drift.webp`
+- `public/ART/NOEMI ART/noemi-blue-gold-patina.webp`
+- `public/ART/NOEMI ART/noemi-blue-ochre-mist.webp`
+- `public/ART/NOEMI ART/noemi-coastal-posts-full.webp`
+- `public/ART/NOEMI ART/noemi-coastal-posts.webp`
+- `public/ART/NOEMI ART/noemi-coastal-triptych.webp`
+- `public/ART/NOEMI ART/noemi-dunes-at-dusk.webp`
+- `public/ART/NOEMI ART/noemi-gold-blossom-branches.webp`
+- `public/ART/NOEMI ART/noemi-gold-botanical-drift.webp`
+- `public/ART/NOEMI ART/noemi-gold-circle-drift.webp`
+- `public/ART/NOEMI ART/noemi-gold-grey-wave-field.webp`
+- `public/ART/NOEMI ART/noemi-gold-line-triptych.webp`
+- `public/ART/NOEMI ART/noemi-gold-mineral-bloom.webp`
+- `public/ART/NOEMI ART/noemi-gold-vertical-plume.webp`
+- `public/ART/NOEMI ART/noemi-grey-coastal-horizon.webp`
+- `public/ART/NOEMI ART/noemi-marble-gold-vertical.webp`
+- `public/ART/NOEMI ART/noemi-minimal-horizon.webp`
+- `public/ART/NOEMI ART/noemi-monochrome-gold-passage.webp`
+- `public/ART/NOEMI ART/noemi-muted-coastal-expanse.webp`
+- `public/ART/NOEMI ART/noemi-neutral-diptych-strata.webp`
+- `public/ART/NOEMI ART/noemi-pale-gold-triptych.webp`
+- `public/ART/NOEMI ART/noemi-pale-modular-panels.webp`
+- `public/ART/NOEMI ART/noemi-pale-textured-horizon.webp`
+- `public/ART/NOEMI ART/noemi-pale-textured-landscape.webp`
+- `public/ART/NOEMI ART/noemi-panoramic-gold-horizon.webp`
+- `public/ART/NOEMI ART/noemi-quiet-shore-horizon.webp`
+- `public/ART/NOEMI ART/noemi-smoky-gold-vertical.webp`
+- `public/ART/NOEMI ART/noemi-soft-beach-horizon.webp`
+- `public/ART/RONAN ART/RONAN-Photoroom.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-01.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-02.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-03.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-04.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-05.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-06.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-07.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-08.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-09.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-10.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-11.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-12.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-13.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-14.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-15.webp`
+- `public/ART/RONAN ART/environments/ronan-environment-16.webp`
+- `public/ART/RONAN ART/ronan-aqua-storm-break-full.webp`
+- `public/ART/RONAN ART/ronan-aqua-storm-break.webp`
+- `public/ART/RONAN ART/ronan-black-gold-vertical.webp`
+- `public/ART/RONAN ART/ronan-blue-black-gold-horizon.webp`
+- `public/ART/RONAN ART/ronan-blue-gold-wave-full.webp`
+- `public/ART/RONAN ART/ronan-blue-gold-wave.webp`
+- `public/ART/RONAN ART/ronan-charcoal-gold-vertical.webp`
+- `public/ART/RONAN ART/ronan-gold-black-thicket.webp`
+- `public/ART/RONAN ART/ronan-gold-diptych-surge.webp`
+- `public/ART/RONAN ART/ronan-gold-horizon-field.webp`
+- `public/ART/RONAN ART/ronan-gold-silver-horizon.webp`
+- `public/ART/RONAN ART/ronan-green-black-current.webp`
+- `public/ART/RONAN ART/ronan-green-foam-field.webp`
+- `public/ART/RONAN ART/ronan-ochre-mist-vertical.webp`
+- `public/ART/RONAN ART/ronan-pale-gold-relief-field.webp`
+- `public/ART/RONAN ART/ronan-silver-blue-gold-field.webp`
+- `public/ART/RONAN ART/ronan-soft-mountain-haze.webp`
+- `public/ART/RONAN ART/ronan-teal-black-field.webp`
+- `public/ART/RONAN ART/ronan-teal-black-horizontal-field.webp`
+- `public/ART/RONAN ART/ronan-turquoise-gold-strata.webp`
+- `public/ART/RONAN ART/ronan-warm-grey-horizon.webp`
+- `public/ART/RONAN ART/ronan-white-gold-vertical-field.webp`
+- `public/ART/RONAN ART/ronan-yellow-grey-gradient.webp`
+- `public/favicon.ico`
+- `public/logos/logo.webp`
+- `public/og/artist-marzi.jpg`
+- `public/og/artist-naser.jpg`
+- `public/og/artist-noemi.jpg`
+- `public/og/artist-ronan.jpg`
+- `public/og/artists.jpg`
+- `public/og/contact.jpg`
+- `public/og/home.jpg`
+- `public/og/inspired.jpg`
+
+### Image generation inputs (60)
+
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-01.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-02.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-03.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-04.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-05.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-06.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-07.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-08.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-09.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-10.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-11.jpg`
+- `assets/image-sources/ART/MARZI ART/environments/marzi-environment-12.jpg`
+- `assets/image-sources/ART/NASER ART/environments/naser-environment-01.jpg`
+- `assets/image-sources/ART/NASER ART/environments/naser-environment-02.jpg`
+- `assets/image-sources/ART/NASER ART/environments/naser-environment-03.jpg`
+- `assets/image-sources/ART/NASER ART/environments/naser-environment-04.jpg`
+- `assets/image-sources/ART/NASER ART/environments/naser-environment-08.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-01.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-02.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-03.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-04.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-05.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-06.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-07.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-08.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-09.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-10.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-11.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-12.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-13.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-14.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-15.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-16.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-17.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-18.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-19.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-20.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-21.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-22.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-23.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-24.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-25.jpg`
+- `assets/image-sources/ART/NOEMI ART/environments/noemi-environment-26.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-01.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-02.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-03.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-04.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-05.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-06.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-07.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-08.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-09.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-10.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-11.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-12.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-13.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-14.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-15.jpg`
+- `assets/image-sources/ART/RONAN ART/environments/ronan-environment-16.jpg`
+- `assets/image-sources/logos/logo.png`
+
+### Documentation and design references (1)
+
+- `assets/references/Look of Website .png`
+
+### Archived unused images (1)
+
+- `assets/archive/ART/MARZI ART/marzi-gold-botanical-canopy-full.webp`
+
+## THU at Design
+
+### Used by the site (3)
+
+- `public/favicon.ico`
+- `public/images/home/book.jpeg`
+- `public/images/home/hero-image.jpeg`
+
+### Archived unused images (2)
+
+- `assets/archive/welcome/logo-dark.svg`
+- `assets/archive/welcome/logo-light.svg`
+
+## THU Design Projects
+
+### Used by the site (247)
+
+- `public/about-imgs/about-craftsmanship-1.avif`
+- `public/about-imgs/about-craftsmanship-2.avif`
+- `public/about-imgs/about-craftsmanship-3.avif`
+- `public/favicon.ico`
+- `public/logos/THU_Design_Projects_nobg_black.png`
+- `public/logos/THU_Design_Projects_nobg_white.png`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-1.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-2.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-3.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-4.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-5.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-6.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-7.avif`
+- `public/projects/27th_ave_13560/27th-ave-13560-surrey-8.avif`
+- `public/projects/alberni_st_1568/alberni-st-1568-4001-vancouver-1.avif`
+- `public/projects/alberni_st_1568/alberni-st-1568-4001-vancouver-2.avif`
+- `public/projects/alberni_st_1568/alberni-st-1568-4001-vancouver-3.avif`
+- `public/projects/alberni_st_1568/alberni-st-1568-4001-vancouver-4.avif`
+- `public/projects/alberni_st_1568/alberni-st-1568-4001-vancouver-5.avif`
+- `public/projects/angus_dr_8083/angus-dr-8083-vancouver-1.avif`
+- `public/projects/angus_dr_8083/angus-dr-8083-vancouver-2.avif`
+- `public/projects/angus_dr_8083/angus-dr-8083-vancouver-3.avif`
+- `public/projects/angus_dr_8083/angus-dr-8083-vancouver-4.avif`
+- `public/projects/angus_dr_8083/angus-dr-8083-vancouver-5.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-1.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-2.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-3.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-4.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-5.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-6.avif`
+- `public/projects/armstrong_st_7577/armstrong-st-7577-richmond-7.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-1.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-2.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-3.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-4.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-5.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-6.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-7.avif`
+- `public/projects/balfour_ave_1263/balfour-ave-1263-vancouver-8.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-1.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-2.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-3.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-4.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-5.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-6.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-7.avif`
+- `public/projects/blenheim_st_4741/blenheim-st-4741-vancouver-8.avif`
+- `public/projects/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-1.avif`
+- `public/projects/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-2.avif`
+- `public/projects/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-3.avif`
+- `public/projects/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-4.avif`
+- `public/projects/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-5.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-1.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-2.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-3.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-4.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-5.avif`
+- `public/projects/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-6.avif`
+- `public/projects/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-1.avif`
+- `public/projects/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-2.avif`
+- `public/projects/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-3.avif`
+- `public/projects/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-4.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-1.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-2.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-3.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-4.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-5.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-6.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-7.avif`
+- `public/projects/cambie_st_885/cambie-st-885-2500-vancouver-8.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-1.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-2.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-3.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-4.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-5.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-6.avif`
+- `public/projects/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-7.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-1.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-10.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-2.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-3.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-4.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-5.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-6.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-7.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-8.avif`
+- `public/projects/claysmith_rd_8128/claysmith-rd-8128-richmond-9.avif`
+- `public/projects/crestline_rd_1095/crestline-rd-1095-west-vancouver-1.avif`
+- `public/projects/crestline_rd_1095/crestline-rd-1095-west-vancouver-2.avif`
+- `public/projects/crestline_rd_1095/crestline-rd-1095-west-vancouver-3.avif`
+- `public/projects/crestline_rd_1095/crestline-rd-1095-west-vancouver-4.avif`
+- `public/projects/crestline_rd_1095/crestline-rd-1095-west-vancouver-5.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-1.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-2.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-3.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-4.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-5.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-6.avif`
+- `public/projects/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-7.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-1.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-2.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-3.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-4.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-5.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-6.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-7.avif`
+- `public/projects/fairbrook_cres_8500/fairbrook-cres-8500-richmond-8.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-1.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-10.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-11.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-2.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-3.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-4.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-5.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-6.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-7.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-8.avif`
+- `public/projects/fairfax_cres_8531/fairfax-cres-8531-richmond-9.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-1.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-2.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-3.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-4.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-5.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-6.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-7.avif`
+- `public/projects/finn_rd_8731/finn-rd-8731-richmond-8.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-1.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-2.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-3.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-4.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-5.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-6.avif`
+- `public/projects/gibbons_dr_6780/gibbons-dr-6780-richmond-7.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-1.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-2.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-3.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-4.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-5.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-6.avif`
+- `public/projects/gilston_rd_1112/gilston-rd-1112-west-vancouver-7.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-1.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-2.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-3.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-4.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-5.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-6.avif`
+- `public/projects/groveland_road_928/groveland-road-928-west-vancouver-7.avif`
+- `public/projects/howe-st-1480/howe-st-1480-vancouver-1.avif`
+- `public/projects/howe-st-1480/howe-st-1480-vancouver-2.avif`
+- `public/projects/howe-st-1480/howe-st-1480-vancouver-3.avif`
+- `public/projects/howe-st-1480/howe-st-1480-vancouver-4.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-1.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-2.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-3.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-4.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-5.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-6.avif`
+- `public/projects/king_georges_way_815/king-georges-way-815-west-vancouver-7.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-1.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-2.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-3.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-4.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-5.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-6.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-7.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-8.avif`
+- `public/projects/king_georges_way_830/king-georges-way-830-west-vancouver-9.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-1.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-2.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-3.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-4.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-5.avif`
+- `public/projects/lyon-rd-6420/lyon-rd-6420-delta-6.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-1.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-2.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-3.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-4.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-5.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-6.avif`
+- `public/projects/mathers_ave_2495/mathers-ave-2495-west-vancouver-7.avif`
+- `public/projects/quayside_dr_680/quayside-dr-680-4405-new-westminster-1.avif`
+- `public/projects/quayside_dr_680/quayside-dr-680-4405-new-westminster-2.avif`
+- `public/projects/quayside_dr_680/quayside-dr-680-4405-new-westminster-3.avif`
+- `public/projects/quayside_dr_680/quayside-dr-680-4405-new-westminster-4.avif`
+- `public/projects/quayside_dr_680/quayside-dr-680-4405-new-westminster-5.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-1.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-10.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-11.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-2.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-3.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-4.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-5.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-6.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-7.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-8.avif`
+- `public/projects/robson_st_1408/robson-st-1408-2901-vancouver-9.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-1.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-10.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-11.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-2.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-3.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-4.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-5.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-6.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-7.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-8.avif`
+- `public/projects/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-9.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-1.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-2.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-3.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-4.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-5.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-6.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-7.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-8.avif`
+- `public/projects/trumond_ave_3428/trumond-ave-3428-richmond-9.avif`
+- `public/projects/w26_residence/w26-residence-1.avif`
+- `public/projects/w26_residence/w26-residence-2.avif`
+- `public/projects/w26_residence/w26-residence-3.avif`
+- `public/projects/w26_residence/w26-residence-4.avif`
+- `public/projects/w26_residence/w26-residence-5.avif`
+- `public/projects/w26_residence/w26-residence-6.avif`
+- `public/projects/w26_residence/w26-residence-7.avif`
+- `public/projects/w26_residence/w26-residence-8.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-1.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-2.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-3.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-4.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-5.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-6.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-7.avif`
+- `public/projects/w_28th_ave_1528/w-28th-ave-1528-vancouver-8.avif`
+- `public/projects/w_61st_ave_2077/w-61st-ave-2077-vancouver-1.avif`
+- `public/projects/w_61st_ave_2077/w-61st-ave-2077-vancouver-2.avif`
+- `public/projects/w_61st_ave_2077/w-61st-ave-2077-vancouver-3.avif`
+- `public/projects/w_61st_ave_2077/w-61st-ave-2077-vancouver-4.avif`
+- `public/projects/w_61st_ave_2077/w-61st-ave-2077-vancouver-5.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-1.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-10.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-2.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-3.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-4.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-5.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-6.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-7.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-8.avif`
+- `public/projects/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-9.avif`
+
+### Archived unused images (5)
+
+- `assets/archive/logos/THU Design Projects Logo Black bg.png`
+- `assets/archive/logos/THU Design Projects Logo White bg.png`
+- `assets/archive/projects/armstrong_st_7577/armstrong-st-7577-richmond-10.avif`
+- `assets/archive/projects/armstrong_st_7577/armstrong-st-7577-richmond-8.avif`
+- `assets/archive/projects/armstrong_st_7577/armstrong-st-7577-richmond-9.avif`
+
+## THU Edition
+
+### Used by the site (545)
+
+- `public/images/brand/thu-edition-logo-horizontal.webp`
+- `public/images/brand/thu-edition-logo.png`
+- `public/images/cutouts/adrien-lounge-chair-1.webp`
+- `public/images/cutouts/adrien-lounge-chair-2.webp`
+- `public/images/cutouts/adrien-lounge-chair-3.webp`
+- `public/images/cutouts/altair-console-table-1.webp`
+- `public/images/cutouts/altair-console-table-2.webp`
+- `public/images/cutouts/altair-console-table-3.webp`
+- `public/images/cutouts/amelie-accent-table-1.webp`
+- `public/images/cutouts/amelie-accent-table-2.webp`
+- `public/images/cutouts/arcelle-side-table-1.webp`
+- `public/images/cutouts/arcelle-side-table-2.webp`
+- `public/images/cutouts/arcelle-side-table-3.webp`
+- `public/images/cutouts/arden-armchair-1.webp`
+- `public/images/cutouts/arden-armchair-2.webp`
+- `public/images/cutouts/arden-armchair-3.webp`
+- `public/images/cutouts/aurelio-armchair-1.webp`
+- `public/images/cutouts/aurelio-armchair-2.webp`
+- `public/images/cutouts/aurelio-armchair-3.webp`
+- `public/images/cutouts/aurelio-armchair-4.webp`
+- `public/images/cutouts/aurelio-armchair-5.webp`
+- `public/images/cutouts/aurelio-armchair-6.webp`
+- `public/images/cutouts/aurelio-armchair-paisley-edition-1.webp`
+- `public/images/cutouts/aurelio-armchair-paisley-edition-2.webp`
+- `public/images/cutouts/aurelio-armchair-paisley-edition-3.webp`
+- `public/images/cutouts/aveline-armchair-1.webp`
+- `public/images/cutouts/aveline-armchair-2.webp`
+- `public/images/cutouts/aveline-armchair-3.webp`
+- `public/images/cutouts/azure-lounge-chair-1.webp`
+- `public/images/cutouts/azure-lounge-chair-2.webp`
+- `public/images/cutouts/azure-lounge-chair-3.webp`
+- `public/images/cutouts/bastien-side-table-1.webp`
+- `public/images/cutouts/bastien-side-table-2.webp`
+- `public/images/cutouts/beaumont-armchair-1.webp`
+- `public/images/cutouts/beaumont-armchair-2.webp`
+- `public/images/cutouts/beaumont-armchair-3.webp`
+- `public/images/cutouts/bellagio-lounge-chair-1.webp`
+- `public/images/cutouts/bellagio-lounge-chair-2.webp`
+- `public/images/cutouts/bellagio-lounge-chair-3.webp`
+- `public/images/cutouts/bellagio-lounge-chair-4.webp`
+- `public/images/cutouts/bellmont-ottoman-1.webp`
+- `public/images/cutouts/bellmont-ottoman-2.webp`
+- `public/images/cutouts/cavendish-coffee-table-1.webp`
+- `public/images/cutouts/cavendish-coffee-table-2.webp`
+- `public/images/cutouts/cavendish-coffee-table-3.webp`
+- `public/images/cutouts/cavendish-side-table-1.webp`
+- `public/images/cutouts/cavendish-side-table-2.webp`
+- `public/images/cutouts/cavendish-side-table-3.webp`
+- `public/images/cutouts/cavendish-sofa-1.webp`
+- `public/images/cutouts/cavendish-sofa-2.webp`
+- `public/images/cutouts/cavendish-sofa-3.webp`
+- `public/images/cutouts/celeste-dining-chair-1.webp`
+- `public/images/cutouts/celeste-dining-chair-2.webp`
+- `public/images/cutouts/celeste-dining-chair-3.webp`
+- `public/images/cutouts/chantilly-dining-ensemble-1.webp`
+- `public/images/cutouts/chantilly-dining-ensemble-2.webp`
+- `public/images/cutouts/chantilly-dining-ensemble-3.webp`
+- `public/images/cutouts/chantilly-dining-ensemble-4.webp`
+- `public/images/cutouts/chevalier-armchair-1.webp`
+- `public/images/cutouts/chevalier-armchair-2.webp`
+- `public/images/cutouts/chevalier-armchair-3.webp`
+- `public/images/cutouts/chevalier-sofa-1.webp`
+- `public/images/cutouts/chevalier-sofa-2.webp`
+- `public/images/cutouts/chevalier-sofa-3.webp`
+- `public/images/cutouts/chevalier-sofa-4.webp`
+- `public/images/cutouts/cheverny-console-table-1.webp`
+- `public/images/cutouts/cheverny-console-table-2.webp`
+- `public/images/cutouts/cheverny-console-table-3.webp`
+- `public/images/cutouts/cheverny-console-table-4.webp`
+- `public/images/cutouts/cheverny-console-table-5.webp`
+- `public/images/cutouts/cheverny-console-table-6.webp`
+- `public/images/cutouts/cheverny-console-table-7.webp`
+- `public/images/cutouts/cressent-side-table-1.webp`
+- `public/images/cutouts/cressent-side-table-2.webp`
+- `public/images/cutouts/cressent-side-table-3.webp`
+- `public/images/cutouts/dorian-writing-desk-1.webp`
+- `public/images/cutouts/dorian-writing-desk-2.webp`
+- `public/images/cutouts/dorian-writing-desk-3.webp`
+- `public/images/cutouts/dorian-writing-desk-4.webp`
+- `public/images/cutouts/dorian-writing-desk-5.webp`
+- `public/images/cutouts/dorian-writing-desk-6.webp`
+- `public/images/cutouts/eloise-armchair-1.webp`
+- `public/images/cutouts/eloise-armchair-2.webp`
+- `public/images/cutouts/eloise-armchair-3.webp`
+- `public/images/cutouts/enzo-pedestal-chair-1.webp`
+- `public/images/cutouts/enzo-pedestal-chair-2.webp`
+- `public/images/cutouts/enzo-pedestal-chair-3.webp`
+- `public/images/cutouts/estelle-chaise-longue-1.webp`
+- `public/images/cutouts/estelle-chaise-longue-2.webp`
+- `public/images/cutouts/estelle-chaise-longue-3.webp`
+- `public/images/cutouts/florence-armchair-1.webp`
+- `public/images/cutouts/florence-armchair-2.webp`
+- `public/images/cutouts/florence-armchair-3.webp`
+- `public/images/cutouts/laurent-armchair-1.webp`
+- `public/images/cutouts/laurent-armchair-2.webp`
+- `public/images/cutouts/laurent-armchair-3.webp`
+- `public/images/cutouts/lisette-accent-chest-1.webp`
+- `public/images/cutouts/lisette-accent-chest-2.webp`
+- `public/images/cutouts/lucien-coffee-table-1.webp`
+- `public/images/cutouts/lucien-coffee-table-2.webp`
+- `public/images/cutouts/lucien-coffee-table-3.webp`
+- `public/images/cutouts/lucien-coffee-table-4.webp`
+- `public/images/cutouts/marceau-armchair-1.webp`
+- `public/images/cutouts/marceau-armchair-2.webp`
+- `public/images/cutouts/marceau-armchair-3.webp`
+- `public/images/cutouts/marceau-armchair-4.webp`
+- `public/images/cutouts/marceau-armchair-5.webp`
+- `public/images/cutouts/marceau-armchair-6.webp`
+- `public/images/cutouts/marceau-armchair-7.webp`
+- `public/images/cutouts/marceau-armchair-8.webp`
+- `public/images/cutouts/marceau-armchair-9.webp`
+- `public/images/cutouts/massimo-ottoman-1.webp`
+- `public/images/cutouts/massimo-ottoman-2.webp`
+- `public/images/cutouts/mirabelle-chest-1.webp`
+- `public/images/cutouts/mirabelle-chest-2.webp`
+- `public/images/cutouts/mirabelle-chest-3.webp`
+- `public/images/cutouts/montclair-wingback-chair-1.webp`
+- `public/images/cutouts/montclair-wingback-chair-2.webp`
+- `public/images/cutouts/montclair-wingback-chair-3.webp`
+- `public/images/cutouts/orbis-coffee-table-ensemble-1.webp`
+- `public/images/cutouts/orbis-coffee-table-ensemble-2.webp`
+- `public/images/cutouts/orbis-coffee-table-ensemble-3.webp`
+- `public/images/cutouts/orbis-coffee-table-ensemble-4.webp`
+- `public/images/cutouts/ravel-armchair-1.webp`
+- `public/images/cutouts/ravel-armchair-2.webp`
+- `public/images/cutouts/ravel-armchair-3.webp`
+- `public/images/cutouts/ravel-armchair-4.webp`
+- `public/images/cutouts/roseline-pedestal-table-1.webp`
+- `public/images/cutouts/roseline-pedestal-table-2.webp`
+- `public/images/cutouts/seraphine-bench-1.webp`
+- `public/images/cutouts/seraphine-bench-2.webp`
+- `public/images/cutouts/severin-coffee-table-1.webp`
+- `public/images/cutouts/severin-coffee-table-2.webp`
+- `public/images/cutouts/severin-console-table-1.webp`
+- `public/images/cutouts/severin-console-table-2.webp`
+- `public/images/cutouts/severin-console-table-3.webp`
+- `public/images/cutouts/severin-console-table-4.webp`
+- `public/images/cutouts/severin-console-table-5.webp`
+- `public/images/cutouts/severin-console-table-6.webp`
+- `public/images/cutouts/severin-console-table-7.webp`
+- `public/images/cutouts/severin-console-table-8.webp`
+- `public/images/cutouts/severin-console-table-9.webp`
+- `public/images/cutouts/sienna-lounge-chair-1.webp`
+- `public/images/cutouts/sienna-lounge-chair-2.webp`
+- `public/images/cutouts/sienna-lounge-chair-3.webp`
+- `public/images/cutouts/solenne-lounge-chair-1.webp`
+- `public/images/cutouts/solenne-lounge-chair-2.webp`
+- `public/images/cutouts/solenne-lounge-chair-3.webp`
+- `public/images/cutouts/treville-accent-table-1.webp`
+- `public/images/cutouts/treville-accent-table-2.webp`
+- `public/images/cutouts/valence-armchair-1.webp`
+- `public/images/cutouts/valence-armchair-2.webp`
+- `public/images/cutouts/valence-armchair-3.webp`
+- `public/images/cutouts/varenne-coffee-table-1.webp`
+- `public/images/cutouts/varenne-coffee-table-2.webp`
+- `public/images/cutouts/varenne-side-table-1.webp`
+- `public/images/cutouts/varenne-side-table-2.webp`
+- `public/images/cutouts/vendome-demilune-console-1.webp`
+- `public/images/cutouts/vendome-demilune-console-2.webp`
+- `public/images/cutouts/vendome-oval-table-1.webp`
+- `public/images/cutouts/vendome-oval-table-2.webp`
+- `public/images/cutouts/windsor-wingback-chair-1.webp`
+- `public/images/cutouts/windsor-wingback-chair-2.webp`
+- `public/images/cutouts/windsor-wingback-chair-3.webp`
+- `public/images/cutouts/windsor-wingback-chair-4.webp`
+- `public/images/cutouts/windsor-wingback-chair-5.webp`
+- `public/images/cutouts/ws-art-deco-sofa-1.webp`
+- `public/images/cutouts/ws-austrian-biedermeier-style-occasional-chair-1-1.webp`
+- `public/images/cutouts/ws-biedermeier-writing-desk-1.webp`
+- `public/images/cutouts/ws-biedermeier-writing-desk-2.webp`
+- `public/images/cutouts/ws-biedermeier-writing-desk-3.webp`
+- `public/images/cutouts/ws-biedermeier-writing-desk-4.webp`
+- `public/images/cutouts/ws-duchess-of-devonshire-armchair-1.webp`
+- `public/images/cutouts/ws-fauteuil-entrelas-dining-side-chair-1.webp`
+- `public/images/cutouts/ws-galaxy-armchair-1.webp`
+- `public/images/cutouts/ws-galaxy-side-chair-1.webp`
+- `public/images/cutouts/ws-galaxy-side-chair-2.webp`
+- `public/images/cutouts/ws-galaxy-side-chair-3.webp`
+- `public/images/cutouts/ws-galaxy-side-chair-4.webp`
+- `public/images/cutouts/ws-genovese-louis-xv-style-venetian-occasional-chair-1.webp`
+- `public/images/cutouts/ws-gothic-back-armchair-1.webp`
+- `public/images/cutouts/ws-italian-art-deco-armchair-1-1.webp`
+- `public/images/cutouts/ws-italian-art-deco-armchair-1-2.webp`
+- `public/images/cutouts/ws-italian-art-deco-armchair-1-3.webp`
+- `public/images/cutouts/ws-italian-art-deco-armchair-1-4.webp`
+- `public/images/cutouts/ws-italian-art-deco-pillowback-sofa-1.webp`
+- `public/images/cutouts/ws-joseph-hoffman-armchair-1.webp`
+- `public/images/cutouts/ws-joseph-hoffman-armchair-2.webp`
+- `public/images/cutouts/ws-joseph-hoffman-armchair-3.webp`
+- `public/images/cutouts/ws-joseph-hoffman-armchair-4.webp`
+- `public/images/cutouts/ws-joseph-hoffman-side-chair-1.webp`
+- `public/images/cutouts/ws-joseph-hoffman-side-chair-2.webp`
+- `public/images/cutouts/ws-joseph-hoffman-side-chair-3.webp`
+- `public/images/cutouts/ws-joseph-hoffman-side-chair-4.webp`
+- `public/images/cutouts/ws-louis-xv-occasional-chair-1-1.webp`
+- `public/images/cutouts/ws-louis-xvi-occasional-chair-1.webp`
+- `public/images/cutouts/ws-louis-xvi-occasional-chair-2.webp`
+- `public/images/cutouts/ws-louis-xvi-occasional-chair-3.webp`
+- `public/images/cutouts/ws-louis-xvi-occasional-chair-4.webp`
+- `public/images/cutouts/ws-louis-xvi-style-bureau-plat-1.webp`
+- `public/images/cutouts/ws-louis-xvi-style-chair-1.webp`
+- `public/images/cutouts/ws-merisier-round-dining-table-1.webp`
+- `public/images/cutouts/ws-mid-century-begere-style-lounge-chair-1.webp`
+- `public/images/cutouts/ws-palazzo-capponi-chair-1.webp`
+- `public/images/cutouts/ws-paris-chair-1.webp`
+- `public/images/cutouts/ws-paris-chair-2.webp`
+- `public/images/cutouts/ws-paris-chair-3.webp`
+- `public/images/cutouts/ws-paris-chair-4.webp`
+- `public/images/cutouts/ws-r-m-s-art-deco-lounge-chair-1-1.webp`
+- `public/images/cutouts/ws-r-m-s-art-deco-lounge-chair-1-2.webp`
+- `public/images/cutouts/ws-r-m-s-art-deco-lounge-chair-1-3.webp`
+- `public/images/cutouts/ws-r-m-s-art-deco-lounge-chair-1-4.webp`
+- `public/images/cutouts/ws-rams-foot-lounge-chair-1.webp`
+- `public/images/cutouts/ws-ruhlmann-occasional-chair-1.webp`
+- `public/images/cutouts/ws-villa-chellini-console-1.webp`
+- `public/images/cutouts/ws-villa-chellini-console-2.webp`
+- `public/images/cutouts/ws-villa-chellini-dining-table-1.webp`
+- `public/images/cutouts/ws-vincent-centre-table-1.webp`
+- `public/images/editorial/architecture.webp`
+- `public/images/editorial/colonnade.webp`
+- `public/images/editorial/courtyard.webp`
+- `public/images/editorial/dining-room.webp`
+- `public/images/editorial/gallery.webp`
+- `public/images/editorial/studio.webp`
+- `public/images/fabrics/sj101/adirondak-67.webp`
+- `public/images/fabrics/sj101/adora-98.webp`
+- `public/images/fabrics/sj101/aloha-25.webp`
+- `public/images/fabrics/sj101/alto-65.webp`
+- `public/images/fabrics/sj101/alto-94.webp`
+- `public/images/fabrics/sj101/amarosa-33.webp`
+- `public/images/fabrics/sj101/amarosa-62.webp`
+- `public/images/fabrics/sj101/amica-43.webp`
+- `public/images/fabrics/sj101/apache-44.webp`
+- `public/images/fabrics/sj101/applique-71.webp`
+- `public/images/fabrics/sj101/aristotle-44.webp`
+- `public/images/fabrics/sj101/armani-38.webp`
+- `public/images/fabrics/sj101/armani-66.webp`
+- `public/images/fabrics/sj101/armani-72.webp`
+- `public/images/fabrics/sj101/armani-92.webp`
+- `public/images/fabrics/sj101/arpel-97.webp`
+- `public/images/fabrics/sj101/arrow-96.webp`
+- `public/images/fabrics/sj101/ashanti-73.webp`
+- `public/images/fabrics/sj101/atrium-16.webp`
+- `public/images/fabrics/sj101/atrium-42.webp`
+- `public/images/fabrics/sj101/atrium-69.webp`
+- `public/images/fabrics/sj101/atrium-98.webp`
+- `public/images/fabrics/sj101/azalea-42.webp`
+- `public/images/fabrics/sj101/bali-74.webp`
+- `public/images/fabrics/sj101/baroque-68.webp`
+- `public/images/fabrics/sj101/baroque-75.webp`
+- `public/images/fabrics/sj101/beguile-69.webp`
+- `public/images/fabrics/sj101/beguile-94.webp`
+- `public/images/fabrics/sj101/bellini-64.webp`
+- `public/images/fabrics/sj101/biblos-69.webp`
+- `public/images/fabrics/sj101/birdie-91.webp`
+- `public/images/fabrics/sj101/birdie-92.webp`
+- `public/images/fabrics/sj101/bistro-67.webp`
+- `public/images/fabrics/sj101/bolero-34.webp`
+- `public/images/fabrics/sj101/bolero-90.webp`
+- `public/images/fabrics/sj101/bolero-92.webp`
+- `public/images/fabrics/sj101/bolero-94.webp`
+- `public/images/fabrics/sj101/bolero-96.webp`
+- `public/images/fabrics/sj101/bolero-98.webp`
+- `public/images/fabrics/sj101/botanical-72.webp`
+- `public/images/fabrics/sj101/bouclette-33.webp`
+- `public/images/fabrics/sj101/bouclette-35.webp`
+- `public/images/fabrics/sj101/bouclette-38.webp`
+- `public/images/fabrics/sj101/bouclette-90.webp`
+- `public/images/fabrics/sj101/bouclette-98.webp`
+- `public/images/fabrics/sj101/bouclette-99.webp`
+- `public/images/fabrics/sj101/capiz-11.webp`
+- `public/images/fabrics/sj101/captivate-96.webp`
+- `public/images/fabrics/sj101/captivate-98.webp`
+- `public/images/fabrics/sj101/carlisle-68.webp`
+- `public/images/fabrics/sj101/carmichael-45.webp`
+- `public/images/fabrics/sj101/carmichael-77.webp`
+- `public/images/fabrics/sj101/chacha-44.webp`
+- `public/images/fabrics/sj101/cheetah-34.webp`
+- `public/images/fabrics/sj101/cheetah-93.webp`
+- `public/images/fabrics/sj101/cheetah-98.webp`
+- `public/images/fabrics/sj101/chunky-31.webp`
+- `public/images/fabrics/sj101/chunky-37.webp`
+- `public/images/fabrics/sj101/chunky-95.webp`
+- `public/images/fabrics/sj101/chunky-97.webp`
+- `public/images/fabrics/sj101/city-68.webp`
+- `public/images/fabrics/sj101/colette-93.webp`
+- `public/images/fabrics/sj101/concerto-93.webp`
+- `public/images/fabrics/sj101/confection-75.webp`
+- `public/images/fabrics/sj101/confetti-23.webp`
+- `public/images/fabrics/sj101/confetti-68.webp`
+- `public/images/fabrics/sj101/confetti-77.webp`
+- `public/images/fabrics/sj101/confetti-99.webp`
+- `public/images/fabrics/sj101/contra-67.webp`
+- `public/images/fabrics/sj101/cordova-91.webp`
+- `public/images/fabrics/sj101/crane-52.webp`
+- `public/images/fabrics/sj101/crane-64.webp`
+- `public/images/fabrics/sj101/cranium-92.webp`
+- `public/images/fabrics/sj101/cranium-99.webp`
+- `public/images/fabrics/sj101/crete-65.webp`
+- `public/images/fabrics/sj101/crochet-32.webp`
+- `public/images/fabrics/sj101/crochet-63.webp`
+- `public/images/fabrics/sj101/crochet-95.webp`
+- `public/images/fabrics/sj101/curvacious-43.webp`
+- `public/images/fabrics/sj101/cyclone-17.webp`
+- `public/images/fabrics/sj101/cyclone-31.webp`
+- `public/images/fabrics/sj101/cyclone-73.webp`
+- `public/images/fabrics/sj101/cyclone-95.webp`
+- `public/images/fabrics/sj101/debut-78.webp`
+- `public/images/fabrics/sj101/debut-92.webp`
+- `public/images/fabrics/sj101/debut-93.webp`
+- `public/images/fabrics/sj101/debut-96.webp`
+- `public/images/fabrics/sj101/deco-74.webp`
+- `public/images/fabrics/sj101/destiny-31.webp`
+- `public/images/fabrics/sj101/elks-74.webp`
+- `public/images/fabrics/sj101/elks-94.webp`
+- `public/images/fabrics/sj101/etching-99.webp`
+- `public/images/fabrics/sj101/evocative-45.webp`
+- `public/images/fabrics/sj101/evocative-58.webp`
+- `public/images/fabrics/sj101/evocative-69.webp`
+- `public/images/fabrics/sj101/fauna-99.webp`
+- `public/images/fabrics/sj101/fiore-26.webp`
+- `public/images/fabrics/sj101/flamboro-72.webp`
+- `public/images/fabrics/sj101/flame-61.webp`
+- `public/images/fabrics/sj101/flame-74.webp`
+- `public/images/fabrics/sj101/flame-75.webp`
+- `public/images/fabrics/sj101/flame-96.webp`
+- `public/images/fabrics/sj101/flare-31.webp`
+- `public/images/fabrics/sj101/flare-90.webp`
+- `public/images/fabrics/sj101/floriana-73.webp`
+- `public/images/fabrics/sj101/folia-25.webp`
+- `public/images/fabrics/sj101/folia-44.webp`
+- `public/images/fabrics/sj101/footprints-43.webp`
+- `public/images/fabrics/sj101/foundation-57.webp`
+- `public/images/fabrics/sj101/foundation-62.webp`
+- `public/images/fabrics/sj101/foxtrot-46.webp`
+- `public/images/fabrics/sj101/foxtrot-63.webp`
+- `public/images/fabrics/sj101/foxtrot-73.webp`
+- `public/images/fabrics/sj101/foxtrot-92.webp`
+- `public/images/fabrics/sj101/foxtrot-96.webp`
+- `public/images/fabrics/sj101/foxtrot-99.webp`
+- `public/images/fabrics/sj101/freida-70.webp`
+- `public/images/fabrics/sj101/gabbana-45.webp`
+- `public/images/fabrics/sj101/gallery-45.webp`
+- `public/images/fabrics/sj101/georgina-43.webp`
+- `public/images/fabrics/sj101/glasswork-56.webp`
+- `public/images/fabrics/sj101/grange-97.webp`
+- `public/images/fabrics/sj101/greenhouse-72.webp`
+- `public/images/fabrics/sj101/grid-94.webp`
+- `public/images/fabrics/sj101/gwendoline-44.webp`
+- `public/images/fabrics/sj101/harlequin-77.webp`
+- `public/images/fabrics/sj101/harrod-99.webp`
+- `public/images/fabrics/sj101/hibiscus-46.webp`
+- `public/images/fabrics/sj101/inca-15.webp`
+- `public/images/fabrics/sj101/internet-19.webp`
+- `public/images/fabrics/sj101/isaac-66.webp`
+- `public/images/fabrics/sj101/isaac-72.webp`
+- `public/images/fabrics/sj101/joseph-69.webp`
+- `public/images/fabrics/sj101/jubilee-67.webp`
+- `public/images/fabrics/sj101/kandia-99.webp`
+- `public/images/fabrics/sj101/karta-62.webp`
+- `public/images/fabrics/sj101/kendo-95.webp`
+- `public/images/fabrics/sj101/kiko-64.webp`
+- `public/images/fabrics/sj101/kindred-91.webp`
+- `public/images/fabrics/sj101/labyrinth-32.webp`
+- `public/images/fabrics/sj101/lacage-61.webp`
+- `public/images/fabrics/sj101/lacosta-72.webp`
+- `public/images/fabrics/sj101/lacosta-99.webp`
+- `public/images/fabrics/sj101/lagoon-64.webp`
+- `public/images/fabrics/sj101/lalita-31.webp`
+- `public/images/fabrics/sj101/lalita-41.webp`
+- `public/images/fabrics/sj101/lalita-62.webp`
+- `public/images/fabrics/sj101/lalita-95.webp`
+- `public/images/fabrics/sj101/leaves-98.webp`
+- `public/images/fabrics/sj101/legrande-44.webp`
+- `public/images/fabrics/sj101/linked-98.webp`
+- `public/images/fabrics/sj101/lucera-48.webp`
+- `public/images/fabrics/sj101/lyra-73.webp`
+- `public/images/fabrics/sj101/lyra-96.webp`
+- `public/images/fabrics/sj101/lyra-97.webp`
+- `public/images/fabrics/sj101/manila-31.webp`
+- `public/images/fabrics/sj101/manila-90.webp`
+- `public/images/fabrics/sj101/manila-96.webp`
+- `public/images/fabrics/sj101/manila-97.webp`
+- `public/images/fabrics/sj101/mardigras-43.webp`
+- `public/images/fabrics/sj101/marigold-64.webp`
+- `public/images/fabrics/sj101/marigold-93.webp`
+- `public/images/fabrics/sj101/marimba-33.webp`
+- `public/images/fabrics/sj101/matcha-75.webp`
+- `public/images/fabrics/sj101/mayan-99.webp`
+- `public/images/fabrics/sj101/meadowlark-63.webp`
+- `public/images/fabrics/sj101/melrose-78.webp`
+- `public/images/fabrics/sj101/mengikat-66.webp`
+- `public/images/fabrics/sj101/mia-33.webp`
+- `public/images/fabrics/sj101/mia-92.webp`
+- `public/images/fabrics/sj101/mia-95.webp`
+- `public/images/fabrics/sj101/mia-96.webp`
+- `public/images/fabrics/sj101/miguel-33.webp`
+- `public/images/fabrics/sj101/miguel-62.webp`
+- `public/images/fabrics/sj101/miguel-66.webp`
+- `public/images/fabrics/sj101/miguel-92.webp`
+- `public/images/fabrics/sj101/mimic-65.webp`
+- `public/images/fabrics/sj101/mira-94.webp`
+- `public/images/fabrics/sj101/mission-44.webp`
+- `public/images/fabrics/sj101/monstera-99.webp`
+- `public/images/fabrics/sj101/morella-75.webp`
+- `public/images/fabrics/sj101/network-71.webp`
+- `public/images/fabrics/sj101/network-98.webp`
+- `public/images/fabrics/sj101/nomad-43.webp`
+- `public/images/fabrics/sj101/odette-63.webp`
+- `public/images/fabrics/sj101/optic-96.webp`
+- `public/images/fabrics/sj101/osaka-64.webp`
+- `public/images/fabrics/sj101/osaka-67.webp`
+- `public/images/fabrics/sj101/osaka-75.webp`
+- `public/images/fabrics/sj101/otto-69.webp`
+- `public/images/fabrics/sj101/otto-99.webp`
+- `public/images/fabrics/sj101/ozzy-61.webp`
+- `public/images/fabrics/sj101/ozzy-68.webp`
+- `public/images/fabrics/sj101/palm-75.webp`
+- `public/images/fabrics/sj101/palmetto-92.webp`
+- `public/images/fabrics/sj101/parlor-25.webp`
+- `public/images/fabrics/sj101/parlor-32.webp`
+- `public/images/fabrics/sj101/parlor-66.webp`
+- `public/images/fabrics/sj101/parlor-74.webp`
+- `public/images/fabrics/sj101/parlor-97.webp`
+- `public/images/fabrics/sj101/parrots-45.webp`
+- `public/images/fabrics/sj101/parrots-65.webp`
+- `public/images/fabrics/sj101/partridge-24.webp`
+- `public/images/fabrics/sj101/partridge-31.webp`
+- `public/images/fabrics/sj101/partridge-97.webp`
+- `public/images/fabrics/sj101/peaks-99.webp`
+- `public/images/fabrics/sj101/peony-92.webp`
+- `public/images/fabrics/sj101/peru-16.webp`
+- `public/images/fabrics/sj101/petal-62.webp`
+- `public/images/fabrics/sj101/petal-66.webp`
+- `public/images/fabrics/sj101/petal-71.webp`
+- `public/images/fabrics/sj101/piano-43.webp`
+- `public/images/fabrics/sj101/piano-62.webp`
+- `public/images/fabrics/sj101/piano-65.webp`
+- `public/images/fabrics/sj101/piano-73.webp`
+- `public/images/fabrics/sj101/piano-92.webp`
+- `public/images/fabrics/sj101/piano-98.webp`
+- `public/images/fabrics/sj101/pierce-34.webp`
+- `public/images/fabrics/sj101/pierce-68.webp`
+- `public/images/fabrics/sj101/pindell-25.webp`
+- `public/images/fabrics/sj101/pindell-65.webp`
+- `public/images/fabrics/sj101/poppy-34.webp`
+- `public/images/fabrics/sj101/poppy-47.webp`
+- `public/images/fabrics/sj101/portico-96.webp`
+- `public/images/fabrics/sj101/primrose-67.webp`
+- `public/images/fabrics/sj101/primrose-94.webp`
+- `public/images/fabrics/sj101/primrose-99.webp`
+- `public/images/fabrics/sj101/puzzle-63.webp`
+- `public/images/fabrics/sj101/puzzle-96.webp`
+- `public/images/fabrics/sj101/puzzle-99.webp`
+- `public/images/fabrics/sj101/quadrant-69.webp`
+- `public/images/fabrics/sj101/rafi-94.webp`
+- `public/images/fabrics/sj101/rave-67.webp`
+- `public/images/fabrics/sj101/raya-66.webp`
+- `public/images/fabrics/sj101/renoir-56.webp`
+- `public/images/fabrics/sj101/renoir-65.webp`
+- `public/images/fabrics/sj101/ressina-64.webp`
+- `public/images/fabrics/sj101/ressina-66.webp`
+- `public/images/fabrics/sj101/ressina-67.webp`
+- `public/images/fabrics/sj101/ressina-93.webp`
+- `public/images/fabrics/sj101/ressina-98.webp`
+- `public/images/fabrics/sj101/revera-53.webp`
+- `public/images/fabrics/sj101/ricki-34.webp`
+- `public/images/fabrics/sj101/ricki-36.webp`
+- `public/images/fabrics/sj101/ricki-42.webp`
+- `public/images/fabrics/sj101/ricki-68.webp`
+- `public/images/fabrics/sj101/ricki-77.webp`
+- `public/images/fabrics/sj101/ricki-95.webp`
+- `public/images/fabrics/sj101/river-64.webp`
+- `public/images/fabrics/sj101/riveting-97.webp`
+- `public/images/fabrics/sj101/salvinia-62.webp`
+- `public/images/fabrics/sj101/salvinia-73.webp`
+- `public/images/fabrics/sj101/salvinia-74.webp`
+- `public/images/fabrics/sj101/samba-99.webp`
+- `public/images/fabrics/sj101/shatter-67.webp`
+- `public/images/fabrics/sj101/shockwave-63.webp`
+- `public/images/fabrics/sj101/shockwave-67.webp`
+- `public/images/fabrics/sj101/slick-34.webp`
+- `public/images/fabrics/sj101/slick-36.webp`
+- `public/images/fabrics/sj101/slick-42.webp`
+- `public/images/fabrics/sj101/slick-68.webp`
+- `public/images/fabrics/sj101/slick-77.webp`
+- `public/images/fabrics/sj101/slick-95.webp`
+- `public/images/fabrics/sj101/sonic-96.webp`
+- `public/images/fabrics/sj101/spectacle-97.webp`
+- `public/images/fabrics/sj101/spots-47.webp`
+- `public/images/fabrics/sj101/spots-73.webp`
+- `public/images/fabrics/sj101/spots-91.webp`
+- `public/images/fabrics/sj101/spots-93.webp`
+- `public/images/fabrics/sj101/spots-96.webp`
+- `public/images/fabrics/sj101/spots-99.webp`
+- `public/images/fabrics/sj101/starburst-91.webp`
+- `public/images/fabrics/sj101/starfire-22.webp`
+- `public/images/fabrics/sj101/studly-33.webp`
+- `public/images/fabrics/sj101/summerlea-14.webp`
+- `public/images/fabrics/sj101/summerlea-42.webp`
+- `public/images/fabrics/sj101/summerlea-63.webp`
+- `public/images/fabrics/sj101/summerlea-68.webp`
+- `public/images/fabrics/sj101/tangle-96.webp`
+- `public/images/fabrics/sj101/taverna-98.webp`
+- `public/images/fabrics/sj101/tiger-44.webp`
+- `public/images/fabrics/sj101/tiger-92.webp`
+- `public/images/fabrics/sj101/tiger-99.webp`
+- `public/images/fabrics/sj101/topanga-91.webp`
+- `public/images/fabrics/sj101/trellis-34.webp`
+- `public/images/fabrics/sj101/trellis-57.webp`
+- `public/images/fabrics/sj101/trellis-69.webp`
+- `public/images/fabrics/sj101/tux-92.webp`
+- `public/images/fabrics/sj101/twine-68.webp`
+- `public/images/fabrics/sj101/velveteen-18.webp`
+- `public/images/fabrics/sj101/velveteen-34.webp`
+- `public/images/fabrics/sj101/velveteen-37.webp`
+- `public/images/fabrics/sj101/velveteen-41.webp`
+- `public/images/fabrics/sj101/velveteen-43.webp`
+- `public/images/fabrics/sj101/velveteen-65.webp`
+- `public/images/fabrics/sj101/velveteen-69.webp`
+- `public/images/fabrics/sj101/velveteen-75.webp`
+- `public/images/fabrics/sj101/velveteen-91.webp`
+- `public/images/fabrics/sj101/velveteen-94.webp`
+- `public/images/fabrics/sj101/velveteen-98.webp`
+- `public/images/fabrics/sj101/vine-94.webp`
+- `public/images/fabrics/sj101/viola-43.webp`
+- `public/images/fabrics/sj101/viola-65.webp`
+- `public/images/fabrics/sj101/viola-77.webp`
+- `public/images/fabrics/sj101/voltage-92.webp`
+- `public/images/fabrics/sj101/voltage-95.webp`
+- `public/images/fabrics/sj101/wainscot-38.webp`
+- `public/images/fabrics/sj101/wainscot-69.webp`
+- `public/images/fabrics/sj101/whim-94.webp`
+- `public/images/fabrics/sj101/whimsical-93.webp`
+- `public/images/fabrics/sj101/whimsical-96.webp`
+- `public/images/fabrics/sj101/wilderness-66.webp`
+- `public/images/fabrics/sj101/wish-192.webp`
+- `public/images/fabrics/sj101/wish-32.webp`
+- `public/images/fabrics/sj101/wish-77.webp`
+- `public/images/fabrics/sj101/wish-97.webp`
+- `public/images/fabrics/sj101/zaire-33.webp`
+- `public/images/fabrics/sj101/zambia-31.webp`
+- `public/images/fabrics/sj101/zinnia-64.webp`
+- `public/images/fabrics/sj101/zola-92.webp`
+- `public/images/products/aurelio-armchair-1.webp`
+
+### Documentation and design references (4)
+
+- `docs/paper-background-review.jpg`
+- `docs/paper-detail-review.jpg`
+- `docs/product-framing-review.jpg`
+- `docs/studio-review.jpg`
+
+### Archived unused images (382)
+
+- `assets/archive/brand/favicon.ico`
+- `assets/archive/originals/adrien-lounge-chair-1.webp`
+- `assets/archive/originals/adrien-lounge-chair-2.webp`
+- `assets/archive/originals/adrien-lounge-chair-3.webp`
+- `assets/archive/originals/altair-console-table-1.webp`
+- `assets/archive/originals/altair-console-table-2.webp`
+- `assets/archive/originals/altair-console-table-3.webp`
+- `assets/archive/originals/amelie-accent-table-1.webp`
+- `assets/archive/originals/amelie-accent-table-2.webp`
+- `assets/archive/originals/arcelle-side-table-1.webp`
+- `assets/archive/originals/arcelle-side-table-2.webp`
+- `assets/archive/originals/arcelle-side-table-3.webp`
+- `assets/archive/originals/arden-armchair-1.webp`
+- `assets/archive/originals/arden-armchair-2.webp`
+- `assets/archive/originals/arden-armchair-3.webp`
+- `assets/archive/originals/aurelio-armchair-2.webp`
+- `assets/archive/originals/aurelio-armchair-3.webp`
+- `assets/archive/originals/aurelio-armchair-4.webp`
+- `assets/archive/originals/aurelio-armchair-5.webp`
+- `assets/archive/originals/aurelio-armchair-6.webp`
+- `assets/archive/originals/aurelio-armchair-paisley-edition-1.webp`
+- `assets/archive/originals/aurelio-armchair-paisley-edition-2.webp`
+- `assets/archive/originals/aurelio-armchair-paisley-edition-3.webp`
+- `assets/archive/originals/aveline-armchair-1.webp`
+- `assets/archive/originals/aveline-armchair-2.webp`
+- `assets/archive/originals/aveline-armchair-3.webp`
+- `assets/archive/originals/azure-lounge-chair-1.webp`
+- `assets/archive/originals/azure-lounge-chair-2.webp`
+- `assets/archive/originals/azure-lounge-chair-3.webp`
+- `assets/archive/originals/bastien-side-table-1.webp`
+- `assets/archive/originals/bastien-side-table-2.webp`
+- `assets/archive/originals/beaumont-armchair-1.webp`
+- `assets/archive/originals/beaumont-armchair-2.webp`
+- `assets/archive/originals/beaumont-armchair-3.webp`
+- `assets/archive/originals/bellagio-lounge-chair-1.webp`
+- `assets/archive/originals/bellagio-lounge-chair-2.webp`
+- `assets/archive/originals/bellagio-lounge-chair-3.webp`
+- `assets/archive/originals/bellagio-lounge-chair-4.webp`
+- `assets/archive/originals/bellmont-ottoman-1.webp`
+- `assets/archive/originals/bellmont-ottoman-2.webp`
+- `assets/archive/originals/cavendish-coffee-table-1.webp`
+- `assets/archive/originals/cavendish-coffee-table-2.webp`
+- `assets/archive/originals/cavendish-coffee-table-3.webp`
+- `assets/archive/originals/cavendish-side-table-1.webp`
+- `assets/archive/originals/cavendish-side-table-2.webp`
+- `assets/archive/originals/cavendish-side-table-3.webp`
+- `assets/archive/originals/cavendish-sofa-1.webp`
+- `assets/archive/originals/cavendish-sofa-2.webp`
+- `assets/archive/originals/cavendish-sofa-3.webp`
+- `assets/archive/originals/celeste-dining-chair-1.webp`
+- `assets/archive/originals/celeste-dining-chair-2.webp`
+- `assets/archive/originals/celeste-dining-chair-3.webp`
+- `assets/archive/originals/chantilly-dining-ensemble-1.webp`
+- `assets/archive/originals/chantilly-dining-ensemble-2.webp`
+- `assets/archive/originals/chantilly-dining-ensemble-3.webp`
+- `assets/archive/originals/chantilly-dining-ensemble-4.webp`
+- `assets/archive/originals/chevalier-armchair-1.webp`
+- `assets/archive/originals/chevalier-armchair-2.webp`
+- `assets/archive/originals/chevalier-armchair-3.webp`
+- `assets/archive/originals/chevalier-sofa-1.webp`
+- `assets/archive/originals/chevalier-sofa-2.webp`
+- `assets/archive/originals/chevalier-sofa-3.webp`
+- `assets/archive/originals/chevalier-sofa-4.webp`
+- `assets/archive/originals/cheverny-console-table-1.webp`
+- `assets/archive/originals/cheverny-console-table-2.webp`
+- `assets/archive/originals/cheverny-console-table-3.webp`
+- `assets/archive/originals/cheverny-console-table-4.webp`
+- `assets/archive/originals/cheverny-console-table-5.webp`
+- `assets/archive/originals/cheverny-console-table-6.webp`
+- `assets/archive/originals/cheverny-console-table-7.webp`
+- `assets/archive/originals/cressent-side-table-1.webp`
+- `assets/archive/originals/cressent-side-table-2.webp`
+- `assets/archive/originals/cressent-side-table-3.webp`
+- `assets/archive/originals/dorian-writing-desk-1.webp`
+- `assets/archive/originals/dorian-writing-desk-2.webp`
+- `assets/archive/originals/dorian-writing-desk-3.webp`
+- `assets/archive/originals/dorian-writing-desk-4.webp`
+- `assets/archive/originals/dorian-writing-desk-5.webp`
+- `assets/archive/originals/dorian-writing-desk-6.webp`
+- `assets/archive/originals/eloise-armchair-1.webp`
+- `assets/archive/originals/eloise-armchair-2.webp`
+- `assets/archive/originals/eloise-armchair-3.webp`
+- `assets/archive/originals/enzo-pedestal-chair-1.webp`
+- `assets/archive/originals/enzo-pedestal-chair-2.webp`
+- `assets/archive/originals/enzo-pedestal-chair-3.webp`
+- `assets/archive/originals/estelle-chaise-longue-1.webp`
+- `assets/archive/originals/estelle-chaise-longue-2.webp`
+- `assets/archive/originals/estelle-chaise-longue-3.webp`
+- `assets/archive/originals/florence-armchair-1.webp`
+- `assets/archive/originals/florence-armchair-2.webp`
+- `assets/archive/originals/florence-armchair-3.webp`
+- `assets/archive/originals/laurent-armchair-1.webp`
+- `assets/archive/originals/laurent-armchair-2.webp`
+- `assets/archive/originals/laurent-armchair-3.webp`
+- `assets/archive/originals/lisette-accent-chest-1.webp`
+- `assets/archive/originals/lisette-accent-chest-2.webp`
+- `assets/archive/originals/lucien-coffee-table-1.webp`
+- `assets/archive/originals/lucien-coffee-table-2.webp`
+- `assets/archive/originals/lucien-coffee-table-3.webp`
+- `assets/archive/originals/lucien-coffee-table-4.webp`
+- `assets/archive/originals/marceau-armchair-1.webp`
+- `assets/archive/originals/marceau-armchair-2.webp`
+- `assets/archive/originals/marceau-armchair-3.webp`
+- `assets/archive/originals/marceau-armchair-4.webp`
+- `assets/archive/originals/marceau-armchair-5.webp`
+- `assets/archive/originals/marceau-armchair-6.webp`
+- `assets/archive/originals/marceau-armchair-7.webp`
+- `assets/archive/originals/marceau-armchair-8.webp`
+- `assets/archive/originals/marceau-armchair-9.webp`
+- `assets/archive/originals/massimo-ottoman-1.webp`
+- `assets/archive/originals/massimo-ottoman-2.webp`
+- `assets/archive/originals/mirabelle-chest-1.webp`
+- `assets/archive/originals/mirabelle-chest-2.webp`
+- `assets/archive/originals/mirabelle-chest-3.webp`
+- `assets/archive/originals/montclair-wingback-chair-1.webp`
+- `assets/archive/originals/montclair-wingback-chair-2.webp`
+- `assets/archive/originals/montclair-wingback-chair-3.webp`
+- `assets/archive/originals/orbis-coffee-table-ensemble-1.webp`
+- `assets/archive/originals/orbis-coffee-table-ensemble-2.webp`
+- `assets/archive/originals/orbis-coffee-table-ensemble-3.webp`
+- `assets/archive/originals/orbis-coffee-table-ensemble-4.webp`
+- `assets/archive/originals/ravel-armchair-1.webp`
+- `assets/archive/originals/ravel-armchair-2.webp`
+- `assets/archive/originals/ravel-armchair-3.webp`
+- `assets/archive/originals/ravel-armchair-4.webp`
+- `assets/archive/originals/roseline-pedestal-table-1.webp`
+- `assets/archive/originals/roseline-pedestal-table-2.webp`
+- `assets/archive/originals/seraphine-bench-1.webp`
+- `assets/archive/originals/seraphine-bench-2.webp`
+- `assets/archive/originals/severin-coffee-table-1.webp`
+- `assets/archive/originals/severin-coffee-table-2.webp`
+- `assets/archive/originals/severin-console-table-1.webp`
+- `assets/archive/originals/severin-console-table-2.webp`
+- `assets/archive/originals/severin-console-table-3.webp`
+- `assets/archive/originals/severin-console-table-4.webp`
+- `assets/archive/originals/severin-console-table-5.webp`
+- `assets/archive/originals/severin-console-table-6.webp`
+- `assets/archive/originals/severin-console-table-7.webp`
+- `assets/archive/originals/severin-console-table-8.webp`
+- `assets/archive/originals/severin-console-table-9.webp`
+- `assets/archive/originals/sienna-lounge-chair-1.webp`
+- `assets/archive/originals/sienna-lounge-chair-2.webp`
+- `assets/archive/originals/sienna-lounge-chair-3.webp`
+- `assets/archive/originals/solenne-lounge-chair-1.webp`
+- `assets/archive/originals/solenne-lounge-chair-2.webp`
+- `assets/archive/originals/solenne-lounge-chair-3.webp`
+- `assets/archive/originals/treville-accent-table-1.webp`
+- `assets/archive/originals/treville-accent-table-2.webp`
+- `assets/archive/originals/valence-armchair-1.webp`
+- `assets/archive/originals/valence-armchair-2.webp`
+- `assets/archive/originals/valence-armchair-3.webp`
+- `assets/archive/originals/varenne-coffee-table-1.webp`
+- `assets/archive/originals/varenne-coffee-table-2.webp`
+- `assets/archive/originals/varenne-side-table-1.webp`
+- `assets/archive/originals/varenne-side-table-2.webp`
+- `assets/archive/originals/vendome-demilune-console-1.webp`
+- `assets/archive/originals/vendome-demilune-console-2.webp`
+- `assets/archive/originals/vendome-oval-table-1.webp`
+- `assets/archive/originals/vendome-oval-table-2.webp`
+- `assets/archive/originals/windsor-wingback-chair-1.webp`
+- `assets/archive/originals/windsor-wingback-chair-2.webp`
+- `assets/archive/originals/windsor-wingback-chair-3.webp`
+- `assets/archive/originals/windsor-wingback-chair-4.webp`
+- `assets/archive/originals/windsor-wingback-chair-5.webp`
+- `assets/archive/originals/ws-art-deco-sofa-1.webp`
+- `assets/archive/originals/ws-austrian-biedermeier-style-occasional-chair-1-1.webp`
+- `assets/archive/originals/ws-biedermeier-writing-desk-1.webp`
+- `assets/archive/originals/ws-biedermeier-writing-desk-2.webp`
+- `assets/archive/originals/ws-biedermeier-writing-desk-3.webp`
+- `assets/archive/originals/ws-biedermeier-writing-desk-4.webp`
+- `assets/archive/originals/ws-duchess-of-devonshire-armchair-1.webp`
+- `assets/archive/originals/ws-fauteuil-entrelas-dining-side-chair-1.webp`
+- `assets/archive/originals/ws-galaxy-armchair-1.webp`
+- `assets/archive/originals/ws-galaxy-side-chair-1.webp`
+- `assets/archive/originals/ws-galaxy-side-chair-2.webp`
+- `assets/archive/originals/ws-galaxy-side-chair-3.webp`
+- `assets/archive/originals/ws-galaxy-side-chair-4.webp`
+- `assets/archive/originals/ws-genovese-louis-xv-style-venetian-occasional-chair-1.webp`
+- `assets/archive/originals/ws-gothic-back-armchair-1.webp`
+- `assets/archive/originals/ws-italian-art-deco-armchair-1-1.webp`
+- `assets/archive/originals/ws-italian-art-deco-armchair-1-2.webp`
+- `assets/archive/originals/ws-italian-art-deco-armchair-1-3.webp`
+- `assets/archive/originals/ws-italian-art-deco-armchair-1-4.webp`
+- `assets/archive/originals/ws-italian-art-deco-pillowback-sofa-1.webp`
+- `assets/archive/originals/ws-joseph-hoffman-armchair-1.webp`
+- `assets/archive/originals/ws-joseph-hoffman-armchair-2.webp`
+- `assets/archive/originals/ws-joseph-hoffman-armchair-3.webp`
+- `assets/archive/originals/ws-joseph-hoffman-armchair-4.webp`
+- `assets/archive/originals/ws-joseph-hoffman-side-chair-1.webp`
+- `assets/archive/originals/ws-joseph-hoffman-side-chair-2.webp`
+- `assets/archive/originals/ws-joseph-hoffman-side-chair-3.webp`
+- `assets/archive/originals/ws-joseph-hoffman-side-chair-4.webp`
+- `assets/archive/originals/ws-louis-xv-occasional-chair-1-1.webp`
+- `assets/archive/originals/ws-louis-xvi-occasional-chair-1.webp`
+- `assets/archive/originals/ws-louis-xvi-occasional-chair-2.webp`
+- `assets/archive/originals/ws-louis-xvi-occasional-chair-3.webp`
+- `assets/archive/originals/ws-louis-xvi-occasional-chair-4.webp`
+- `assets/archive/originals/ws-louis-xvi-style-bureau-plat-1.webp`
+- `assets/archive/originals/ws-louis-xvi-style-chair-1.webp`
+- `assets/archive/originals/ws-merisier-round-dining-table-1.webp`
+- `assets/archive/originals/ws-mid-century-begere-style-lounge-chair-1.webp`
+- `assets/archive/originals/ws-palazzo-capponi-chair-1.webp`
+- `assets/archive/originals/ws-paris-chair-1.webp`
+- `assets/archive/originals/ws-paris-chair-2.webp`
+- `assets/archive/originals/ws-paris-chair-3.webp`
+- `assets/archive/originals/ws-paris-chair-4.webp`
+- `assets/archive/originals/ws-r-m-s-art-deco-lounge-chair-1-1.webp`
+- `assets/archive/originals/ws-r-m-s-art-deco-lounge-chair-1-2.webp`
+- `assets/archive/originals/ws-r-m-s-art-deco-lounge-chair-1-3.webp`
+- `assets/archive/originals/ws-r-m-s-art-deco-lounge-chair-1-4.webp`
+- `assets/archive/originals/ws-rams-foot-lounge-chair-1.webp`
+- `assets/archive/originals/ws-ruhlmann-occasional-chair-1.webp`
+- `assets/archive/originals/ws-villa-chellini-console-1.webp`
+- `assets/archive/originals/ws-villa-chellini-console-2.webp`
+- `assets/archive/originals/ws-villa-chellini-dining-table-1.webp`
+- `assets/archive/originals/ws-vincent-centre-table-1.webp`
+- `assets/archive/studio-versions/adrien-lounge-chair-1-studio.webp`
+- `assets/archive/studio-versions/adrien-lounge-chair-2-studio.webp`
+- `assets/archive/studio-versions/adrien-lounge-chair-3-studio.webp`
+- `assets/archive/studio-versions/altair-console-table-1-studio.webp`
+- `assets/archive/studio-versions/altair-console-table-2-studio.webp`
+- `assets/archive/studio-versions/altair-console-table-3-studio.webp`
+- `assets/archive/studio-versions/amelie-accent-table-1-studio.webp`
+- `assets/archive/studio-versions/amelie-accent-table-2-studio.webp`
+- `assets/archive/studio-versions/arcelle-side-table-1-studio.webp`
+- `assets/archive/studio-versions/arcelle-side-table-2-studio.webp`
+- `assets/archive/studio-versions/arcelle-side-table-3-studio.webp`
+- `assets/archive/studio-versions/arden-armchair-1-studio.webp`
+- `assets/archive/studio-versions/arden-armchair-2-studio.webp`
+- `assets/archive/studio-versions/arden-armchair-3-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-1-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-2-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-3-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-4-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-5-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-6-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-paisley-edition-1-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-paisley-edition-2-studio.webp`
+- `assets/archive/studio-versions/aurelio-armchair-paisley-edition-3-studio.webp`
+- `assets/archive/studio-versions/aveline-armchair-1-studio.webp`
+- `assets/archive/studio-versions/aveline-armchair-2-studio.webp`
+- `assets/archive/studio-versions/aveline-armchair-3-studio.webp`
+- `assets/archive/studio-versions/azure-lounge-chair-1-studio.webp`
+- `assets/archive/studio-versions/azure-lounge-chair-2-studio.webp`
+- `assets/archive/studio-versions/azure-lounge-chair-3-studio.webp`
+- `assets/archive/studio-versions/bastien-side-table-1-studio.webp`
+- `assets/archive/studio-versions/bastien-side-table-2-studio.webp`
+- `assets/archive/studio-versions/beaumont-armchair-1-studio.webp`
+- `assets/archive/studio-versions/beaumont-armchair-2-studio.webp`
+- `assets/archive/studio-versions/beaumont-armchair-3-studio.webp`
+- `assets/archive/studio-versions/bellagio-lounge-chair-1-studio.webp`
+- `assets/archive/studio-versions/bellagio-lounge-chair-2-studio.webp`
+- `assets/archive/studio-versions/bellagio-lounge-chair-3-studio.webp`
+- `assets/archive/studio-versions/bellagio-lounge-chair-4-studio.webp`
+- `assets/archive/studio-versions/bellmont-ottoman-1-studio.webp`
+- `assets/archive/studio-versions/bellmont-ottoman-2-studio.webp`
+- `assets/archive/studio-versions/cavendish-coffee-table-1-studio.webp`
+- `assets/archive/studio-versions/cavendish-coffee-table-2-studio.webp`
+- `assets/archive/studio-versions/cavendish-coffee-table-3-studio.webp`
+- `assets/archive/studio-versions/cavendish-side-table-1-studio.webp`
+- `assets/archive/studio-versions/cavendish-side-table-2-studio.webp`
+- `assets/archive/studio-versions/cavendish-side-table-3-studio.webp`
+- `assets/archive/studio-versions/cavendish-sofa-1-studio.webp`
+- `assets/archive/studio-versions/cavendish-sofa-2-studio.webp`
+- `assets/archive/studio-versions/cavendish-sofa-3-studio.webp`
+- `assets/archive/studio-versions/celeste-dining-chair-1-studio.webp`
+- `assets/archive/studio-versions/celeste-dining-chair-2-studio.webp`
+- `assets/archive/studio-versions/celeste-dining-chair-3-studio.webp`
+- `assets/archive/studio-versions/chantilly-dining-ensemble-1-studio.webp`
+- `assets/archive/studio-versions/chantilly-dining-ensemble-2-studio.webp`
+- `assets/archive/studio-versions/chantilly-dining-ensemble-3-studio.webp`
+- `assets/archive/studio-versions/chantilly-dining-ensemble-4-studio.webp`
+- `assets/archive/studio-versions/chevalier-armchair-1-studio.webp`
+- `assets/archive/studio-versions/chevalier-armchair-2-studio.webp`
+- `assets/archive/studio-versions/chevalier-armchair-3-studio.webp`
+- `assets/archive/studio-versions/chevalier-sofa-1-studio.webp`
+- `assets/archive/studio-versions/chevalier-sofa-2-studio.webp`
+- `assets/archive/studio-versions/chevalier-sofa-3-studio.webp`
+- `assets/archive/studio-versions/chevalier-sofa-4-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-1-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-2-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-3-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-4-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-5-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-6-studio.webp`
+- `assets/archive/studio-versions/cheverny-console-table-7-studio.webp`
+- `assets/archive/studio-versions/cressent-side-table-1-studio.webp`
+- `assets/archive/studio-versions/cressent-side-table-2-studio.webp`
+- `assets/archive/studio-versions/cressent-side-table-3-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-1-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-2-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-3-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-4-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-5-studio.webp`
+- `assets/archive/studio-versions/dorian-writing-desk-6-studio.webp`
+- `assets/archive/studio-versions/eloise-armchair-1-studio.webp`
+- `assets/archive/studio-versions/eloise-armchair-2-studio.webp`
+- `assets/archive/studio-versions/eloise-armchair-3-studio.webp`
+- `assets/archive/studio-versions/enzo-pedestal-chair-1-studio.webp`
+- `assets/archive/studio-versions/enzo-pedestal-chair-2-studio.webp`
+- `assets/archive/studio-versions/enzo-pedestal-chair-3-studio.webp`
+- `assets/archive/studio-versions/estelle-chaise-longue-1-studio.webp`
+- `assets/archive/studio-versions/estelle-chaise-longue-2-studio.webp`
+- `assets/archive/studio-versions/estelle-chaise-longue-3-studio.webp`
+- `assets/archive/studio-versions/florence-armchair-1-studio.webp`
+- `assets/archive/studio-versions/florence-armchair-2-studio.webp`
+- `assets/archive/studio-versions/florence-armchair-3-studio.webp`
+- `assets/archive/studio-versions/laurent-armchair-1-studio.webp`
+- `assets/archive/studio-versions/laurent-armchair-2-studio.webp`
+- `assets/archive/studio-versions/laurent-armchair-3-studio.webp`
+- `assets/archive/studio-versions/lisette-accent-chest-1-studio.webp`
+- `assets/archive/studio-versions/lisette-accent-chest-2-studio.webp`
+- `assets/archive/studio-versions/lucien-coffee-table-1-studio.webp`
+- `assets/archive/studio-versions/lucien-coffee-table-2-studio.webp`
+- `assets/archive/studio-versions/lucien-coffee-table-3-studio.webp`
+- `assets/archive/studio-versions/lucien-coffee-table-4-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-1-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-2-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-3-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-4-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-5-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-6-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-7-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-8-studio.webp`
+- `assets/archive/studio-versions/marceau-armchair-9-studio.webp`
+- `assets/archive/studio-versions/massimo-ottoman-1-studio.webp`
+- `assets/archive/studio-versions/massimo-ottoman-2-studio.webp`
+- `assets/archive/studio-versions/mirabelle-chest-1-studio.webp`
+- `assets/archive/studio-versions/mirabelle-chest-2-studio.webp`
+- `assets/archive/studio-versions/mirabelle-chest-3-studio.webp`
+- `assets/archive/studio-versions/montclair-wingback-chair-1-studio.webp`
+- `assets/archive/studio-versions/montclair-wingback-chair-2-studio.webp`
+- `assets/archive/studio-versions/montclair-wingback-chair-3-studio.webp`
+- `assets/archive/studio-versions/orbis-coffee-table-ensemble-1-studio.webp`
+- `assets/archive/studio-versions/orbis-coffee-table-ensemble-2-studio.webp`
+- `assets/archive/studio-versions/orbis-coffee-table-ensemble-3-studio.webp`
+- `assets/archive/studio-versions/orbis-coffee-table-ensemble-4-studio.webp`
+- `assets/archive/studio-versions/ravel-armchair-1-studio.webp`
+- `assets/archive/studio-versions/ravel-armchair-2-studio.webp`
+- `assets/archive/studio-versions/ravel-armchair-3-studio.webp`
+- `assets/archive/studio-versions/ravel-armchair-4-studio.webp`
+- `assets/archive/studio-versions/roseline-pedestal-table-1-studio.webp`
+- `assets/archive/studio-versions/roseline-pedestal-table-2-studio.webp`
+- `assets/archive/studio-versions/seraphine-bench-1-studio.webp`
+- `assets/archive/studio-versions/seraphine-bench-2-studio.webp`
+- `assets/archive/studio-versions/severin-coffee-table-1-studio.webp`
+- `assets/archive/studio-versions/severin-coffee-table-2-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-1-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-2-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-3-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-4-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-5-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-6-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-7-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-8-studio.webp`
+- `assets/archive/studio-versions/severin-console-table-9-studio.webp`
+- `assets/archive/studio-versions/sienna-lounge-chair-1-studio.webp`
+- `assets/archive/studio-versions/sienna-lounge-chair-2-studio.webp`
+- `assets/archive/studio-versions/sienna-lounge-chair-3-studio.webp`
+- `assets/archive/studio-versions/solenne-lounge-chair-1-studio.webp`
+- `assets/archive/studio-versions/solenne-lounge-chair-2-studio.webp`
+- `assets/archive/studio-versions/solenne-lounge-chair-3-studio.webp`
+- `assets/archive/studio-versions/treville-accent-table-1-studio.webp`
+- `assets/archive/studio-versions/treville-accent-table-2-studio.webp`
+- `assets/archive/studio-versions/valence-armchair-1-studio.webp`
+- `assets/archive/studio-versions/valence-armchair-2-studio.webp`
+- `assets/archive/studio-versions/valence-armchair-3-studio.webp`
+- `assets/archive/studio-versions/varenne-coffee-table-1-studio.webp`
+- `assets/archive/studio-versions/varenne-coffee-table-2-studio.webp`
+- `assets/archive/studio-versions/varenne-side-table-1-studio.webp`
+- `assets/archive/studio-versions/varenne-side-table-2-studio.webp`
+- `assets/archive/studio-versions/vendome-demilune-console-1-studio.webp`
+- `assets/archive/studio-versions/vendome-demilune-console-2-studio.webp`
+- `assets/archive/studio-versions/vendome-oval-table-1-studio.webp`
+- `assets/archive/studio-versions/vendome-oval-table-2-studio.webp`
+- `assets/archive/studio-versions/windsor-wingback-chair-1-studio.webp`
+- `assets/archive/studio-versions/windsor-wingback-chair-2-studio.webp`
+- `assets/archive/studio-versions/windsor-wingback-chair-3-studio.webp`
+- `assets/archive/studio-versions/windsor-wingback-chair-4-studio.webp`
+- `assets/archive/studio-versions/windsor-wingback-chair-5-studio.webp`
+- `assets/archive/welcome/logo-dark.svg`
+- `assets/archive/welcome/logo-light.svg`
+
+## THU Furniture
+
+### Used by the site (188)
+
+- `public/custom/adeo_luxe_bed/adeo-luxe-bed.webp`
+- `public/custom/aldric_chair/aldric-chair.webp`
+- `public/custom/alto_dresser/alto-dresser.webp`
+- `public/custom/aria_bed/aria-bed.webp`
+- `public/custom/astoria_collection/astoria-collection.webp`
+- `public/custom/aurea_console/aurea-console.webp`
+- `public/custom/ava_collection/ava-collection.webp`
+- `public/custom/avalon_collection/avalon-collection.webp`
+- `public/custom/azure_bed/azure-bed.webp`
+- `public/custom/bubble_luxe_collection/bubble-luxe-collection.webp`
+- `public/custom/capri_vanity_set/capri-vanity-set.webp`
+- `public/custom/edmund_collection/edmund-collection.webp`
+- `public/custom/elara_chaise/elara-chaise.webp`
+- `public/custom/elowen_collection/elowen-collection.webp`
+- `public/custom/emerson_bed/emerson-bed.webp`
+- `public/custom/enzo_bed/enzo-bed-2.webp`
+- `public/custom/enzo_bed/enzo-bed.webp`
+- `public/custom/flare_bed/flare-bed.webp`
+- `public/custom/florence_console/florence-console.webp`
+- `public/custom/heaven_bed/heaven-bed-2.webp`
+- `public/custom/heaven_bed/heaven-bed.webp`
+- `public/custom/kora_collection/kora-collection-2.webp`
+- `public/custom/kora_collection/kora-collection.webp`
+- `public/custom/luca_collection/luca-collection.webp`
+- `public/custom/lyon_bench/lyon-bench.webp`
+- `public/custom/marlow_collection/marlow-collection.webp`
+- `public/custom/marlow_credenza/marlow-credenza.webp`
+- `public/custom/marlow_sideboard/marlow-sideboard.webp`
+- `public/custom/marseille_bed/marseille-bed.webp`
+- `public/custom/mason_collection/mason-collection.webp`
+- `public/custom/monarch_bed/monarch-bed-2.webp`
+- `public/custom/monarch_bed/monarch-bed.webp`
+- `public/custom/nexa_sideboard/nexa-sideboard.webp`
+- `public/custom/nova_console/nova-console.webp`
+- `public/custom/nova_set/nova-set.webp`
+- `public/custom/nox_nightstand/nox-nightstand.webp`
+- `public/custom/orion_nightstand/orion-nightstand.webp`
+- `public/custom/palermo_bed/palermo-bed.webp`
+- `public/custom/rosa_bed/rosa-bed.webp`
+- `public/custom/saville_bed/saville-bed.webp`
+- `public/custom/seren_nightstand/seren-nightstand.webp`
+- `public/custom/solis_lounge_chair/solis-lounge-chair.webp`
+- `public/custom/valen_accent_chair/valen-accent-chair.webp`
+- `public/custom/valente_collection/valente-collection.webp`
+- `public/custom/valmont_collection/valmont-collection.webp`
+- `public/custom/vela_collection/vela-collection.webp`
+- `public/custom/verona_nightstand/verona-nightstand-2.webp`
+- `public/custom/verona_nightstand/verona-nightstand.webp`
+- `public/custom/vessa_chair/vessa-chair.webp`
+- `public/custom/winston_collection/winston-collection.webp`
+- `public/fabrics/black-golden-01.webp`
+- `public/fabrics/coco-01.webp`
+- `public/fabrics/coco-02.webp`
+- `public/fabrics/coco-03.webp`
+- `public/fabrics/coco-04.webp`
+- `public/fabrics/coco-05.webp`
+- `public/fabrics/color-01.webp`
+- `public/fabrics/color-02.webp`
+- `public/fabrics/color-03.webp`
+- `public/fabrics/cookie-01.webp`
+- `public/fabrics/fluffy-01.webp`
+- `public/fabrics/fluffy-02.webp`
+- `public/fabrics/fluffy-03.webp`
+- `public/fabrics/golden-sand-01.webp`
+- `public/fabrics/grey-01.webp`
+- `public/fabrics/grey-02.webp`
+- `public/fabrics/grey-03.webp`
+- `public/fabrics/grey-04.webp`
+- `public/fabrics/grey-05.webp`
+- `public/fabrics/grey-06.webp`
+- `public/fabrics/harper-01.webp`
+- `public/fabrics/harper-02.webp`
+- `public/fabrics/harper-03.webp`
+- `public/fabrics/harper-04.webp`
+- `public/fabrics/harper-05.webp`
+- `public/fabrics/pattern-01.webp`
+- `public/fabrics/pattern-02.webp`
+- `public/fabrics/pattern-03.webp`
+- `public/fabrics/pattern-04.webp`
+- `public/fabrics/pattern-05.webp`
+- `public/fabrics/silver-01.webp`
+- `public/fabrics/silver-02.webp`
+- `public/fabrics/silver-03.webp`
+- `public/fabrics/silver-04.webp`
+- `public/fabrics/silver-05.webp`
+- `public/fabrics/white-01.webp`
+- `public/fabrics/white-02.webp`
+- `public/favicon.ico`
+- `public/furniture/alice_lounge_chair/alice-lounge-chair-2.webp`
+- `public/furniture/alice_lounge_chair/alice-lounge-chair-3.webp`
+- `public/furniture/alice_lounge_chair/alice-lounge-chair-4.webp`
+- `public/furniture/alice_lounge_chair/alice-lounge-chair-5.webp`
+- `public/furniture/alice_lounge_chair/alice-lounge-chair.webp`
+- `public/furniture/aria_side_table/aria-side-table.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-2.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-3.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-4.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-5.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-6.webp`
+- `public/furniture/ashley_sofa/ashley-sofa-7.webp`
+- `public/furniture/ashley_sofa/ashley-sofa.webp`
+- `public/furniture/billy_sofa/billy-sofa-2.webp`
+- `public/furniture/billy_sofa/billy-sofa-3.webp`
+- `public/furniture/billy_sofa/billy-sofa-4.webp`
+- `public/furniture/billy_sofa/billy-sofa-5.webp`
+- `public/furniture/billy_sofa/billy-sofa-6.webp`
+- `public/furniture/billy_sofa/billy-sofa-7.webp`
+- `public/furniture/billy_sofa/billy-sofa-8.webp`
+- `public/furniture/billy_sofa/billy-sofa.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa-2.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa-3.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa-4.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa-5.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa-6.webp`
+- `public/furniture/elizabeth_sofa/elizabeth-sofa.webp`
+- `public/furniture/ethan_arm_chair/ethan-arm-chair-2.webp`
+- `public/furniture/ethan_arm_chair/ethan-arm-chair-3.webp`
+- `public/furniture/ethan_arm_chair/ethan-arm-chair-4.webp`
+- `public/furniture/ethan_arm_chair/ethan-arm-chair.webp`
+- `public/furniture/hannah_sofa/hannah-sofa-2.webp`
+- `public/furniture/hannah_sofa/hannah-sofa-3.webp`
+- `public/furniture/hannah_sofa/hannah-sofa-4.webp`
+- `public/furniture/hannah_sofa/hannah-sofa-5.webp`
+- `public/furniture/hannah_sofa/hannah-sofa.webp`
+- `public/furniture/jade_side_table/jade-side-table.webp`
+- `public/furniture/justin_sofa/justin-sofa-2.webp`
+- `public/furniture/justin_sofa/justin-sofa-3.webp`
+- `public/furniture/justin_sofa/justin-sofa-4.webp`
+- `public/furniture/justin_sofa/justin-sofa.webp`
+- `public/furniture/karlina_sofa/karlina-sofa-2.webp`
+- `public/furniture/karlina_sofa/karlina-sofa-3.webp`
+- `public/furniture/karlina_sofa/karlina-sofa-4.webp`
+- `public/furniture/karlina_sofa/karlina-sofa-5.webp`
+- `public/furniture/karlina_sofa/karlina-sofa-6.webp`
+- `public/furniture/karlina_sofa/karlina-sofa.webp`
+- `public/furniture/koby_sofa/koby-sofa-10.webp`
+- `public/furniture/koby_sofa/koby-sofa-11.webp`
+- `public/furniture/koby_sofa/koby-sofa-2.webp`
+- `public/furniture/koby_sofa/koby-sofa-3.webp`
+- `public/furniture/koby_sofa/koby-sofa-4.webp`
+- `public/furniture/koby_sofa/koby-sofa-5.webp`
+- `public/furniture/koby_sofa/koby-sofa-6.webp`
+- `public/furniture/koby_sofa/koby-sofa-7.webp`
+- `public/furniture/koby_sofa/koby-sofa-8.webp`
+- `public/furniture/koby_sofa/koby-sofa-9.webp`
+- `public/furniture/koby_sofa/koby-sofa.webp`
+- `public/furniture/koi_office_chair/koi-office-chair-2.webp`
+- `public/furniture/koi_office_chair/koi-office-chair.webp`
+- `public/furniture/mila_ottoman/mila-ottoman-2.webp`
+- `public/furniture/mila_ottoman/mila-ottoman-3.webp`
+- `public/furniture/mila_ottoman/mila-ottoman-4.webp`
+- `public/furniture/mila_ottoman/mila-ottoman.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman-2.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman-3.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman-4.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman-5.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman-6.webp`
+- `public/furniture/monaco_ottoman/monaco-ottoman.webp`
+- `public/furniture/nora_accent_chair/nora-accent-chair-2.webp`
+- `public/furniture/nora_accent_chair/nora-accent-chair-3.webp`
+- `public/furniture/nora_accent_chair/nora-accent-chair.webp`
+- `public/furniture/paris_atelier_ottoman/paris-atelier-ottoman.webp`
+- `public/furniture/rome_ottoman/rome-ottoman-2.webp`
+- `public/furniture/rome_ottoman/rome-ottoman-3.webp`
+- `public/furniture/rome_ottoman/rome-ottoman-4.webp`
+- `public/furniture/rome_ottoman/rome-ottoman.webp`
+- `public/furniture/sia_bench/sia-bench-2.webp`
+- `public/furniture/sia_bench/sia-bench-3.webp`
+- `public/furniture/sia_bench/sia-bench.webp`
+- `public/furniture/th_signature_bed/th-signature-bed.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-2.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-3.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-4.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-5.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-6.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair-7.webp`
+- `public/furniture/thomas_arm_chair/thomas-arm-chair.webp`
+- `public/furniture/vienna_ottoman/vienna-ottoman-2.webp`
+- `public/furniture/vienna_ottoman/vienna-ottoman-3.webp`
+- `public/furniture/vienna_ottoman/vienna-ottoman.webp`
+- `public/furniture/zara_bench/zara-bench-2.webp`
+- `public/furniture/zara_bench/zara-bench.webp`
+- `public/logos/THU_logo_black.png`
+- `public/other/contact-img.webp`
+- `public/other/home-hero.jpg`
+- `public/other/intro-img.webp`
+- `public/other/location-img.webp`
+- `public/other/signature.webp`
+
+### Archived unused images (1)
+
+- `assets/archive/furniture/justin_sofa/justin-sofa-6.webp`
+
+## THU Luxury Homes
+
+### Used by the site (215)
+
+- `public/favicon.ico`
+- `public/home-imgs/home-hero.avif`
+- `public/logos/thuluxuryhomes_logo.png`
+- `public/og/cambie-st-885-og.jpg`
+- `public/og/chancellor-blvd-5662-og.jpg`
+- `public/og/churchill-st-5989-og.jpg`
+- `public/og/claysmith-rd-8128-og.jpg`
+- `public/og/finn-rd-8731-og.jpg`
+- `public/og/main-og.jpg`
+- `public/og/minler-rd-8271-og.jpg`
+- `public/og/ottawa-ave-2356-og.jpg`
+- `public/og/quayside-dr-680-og.jpg`
+- `public/og/reynolds-dr-10780-og.jpg`
+- `public/og/robson-st-1408-og.jpg`
+- `public/og/sandhurst-pl-1416-og.jpg`
+- `public/og/trumond-ave-3428-og.jpg`
+- `public/og/w-georgia-st-1128-og.jpg`
+- `public/og/w26-residence-og.jpg`
+- `public/og/yew-st-5188-og.jpg`
+- `public/projects-imgs/Not shown/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/burkehill-rd-4129/burkehill-rd-4129-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-4.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-1.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-10.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-11.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-12.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-13.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-14.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-15.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-2.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-3.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-4.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-5.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-6.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-7.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-8.avif`
+- `public/projects-imgs/Shown/cambie_st_885/cambie-st-885-2500-vancouver-9.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-1.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-10.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-11.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-12.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-2.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-3.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-4.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-5.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-6.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-7.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-8.avif`
+- `public/projects-imgs/Shown/chancellor_blvd_5662/chancellor-blvd-5662-vancouver-9.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-1.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-10.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-11.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-2.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-3.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-4.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-5.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-6.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-7.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-8.avif`
+- `public/projects-imgs/Shown/churchill_st_5989/churchill-st-5989-vancouver-9.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-1.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-10.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-11.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-12.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-13.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-14.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-15.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-16.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-2.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-3.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-4.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-5.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-6.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-7.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-8.avif`
+- `public/projects-imgs/Shown/claysmith_rd_8128/claysmith-rd-8128-richmond-9.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-1.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-10.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-11.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-2.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-3.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-4.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-5.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-6.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-7.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-8.avif`
+- `public/projects-imgs/Shown/finn_rd_8731/finn-rd-8731-richmond-9.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-1.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-10.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-2.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-3.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-4.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-5.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-6.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-7.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-8.avif`
+- `public/projects-imgs/Shown/minler_rd_8271/minler-rd-8271-richmond-9.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-1.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-10.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-11.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-12.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-13.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-14.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-2.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-3.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-4.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-5.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-6.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-7.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-8.avif`
+- `public/projects-imgs/Shown/ottawa_ave_2356/ottawa-ave-2356-west-vancouver-9.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-1.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-10.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-2.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-3.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-4.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-5.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-6.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-7.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-8.avif`
+- `public/projects-imgs/Shown/quayside_dr_680/quayside-dr-680-4405-new-westminster-9.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-1.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-10.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-11.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-12.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-13.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-14.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-2.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-3.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-4.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-5.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-6.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-7.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-8.avif`
+- `public/projects-imgs/Shown/reynolds_dr_10780/reynolds-dr-10780-richmond-9.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-1.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-10.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-11.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-12.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-13.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-2.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-3.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-4.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-5.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-6.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-7.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-8.avif`
+- `public/projects-imgs/Shown/robson_st_1408/robson-st-1408-2901-vancouver-9.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-1.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-10.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-11.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-12.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-13.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-14.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-15.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-16.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-17.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-18.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-19.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-2.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-3.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-4.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-5.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-6.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-7.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-8.avif`
+- `public/projects-imgs/Shown/sandhurst_pl_1416/sandhurst-pl-1416-west-vancouver-9.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-1.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-10.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-11.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-12.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-13.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-14.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-15.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-16.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-17.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-18.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-2.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-3.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-4.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-5.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-6.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-7.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-8.avif`
+- `public/projects-imgs/Shown/trumond_ave_3428/trumond-ave-3428-richmond-9.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-1.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-10.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-11.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-12.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-13.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-14.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-2.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-3.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-4.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-5.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-6.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-7.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-8.avif`
+- `public/projects-imgs/Shown/w_georgia_st_1128/w-georgia-st-1128-4903-vancouver-9.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-1.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-10.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-11.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-12.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-13.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-2.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-3.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-4.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-5.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-6.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-7.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-8.avif`
+- `public/projects-imgs/Shown/yew_st_5188/yew-st-5188-vancouver-9.avif`
+
+### Image generation inputs (23)
+
+- `assets/image-sources/og/main-og.jpeg`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-4.avif`
+- `public/projects-imgs/Not shown/alberni_st_1568/alberni-st-1568-4001-vancouver-3.avif`
+- `public/projects-imgs/Not shown/angus_dr_8083/angus-dr-8083-vancouver-3.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-6.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-4.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-4.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/crestline_rd_1095/crestline-rd-1095-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-5.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-7.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-5.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/howe-st-1480/howe-st-1480-vancouver-3.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-3.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-5.avif`
+- `public/projects-imgs/Not shown/w_61st_ave_2077/w-61st-ave-2077-vancouver-3.avif`
+
+### Retained project assets (168)
+
+- `public/og/27th-ave-13560-og.jpg`
+- `public/og/alberni-st-1568-og.jpg`
+- `public/og/angus-dr-8083-og.jpg`
+- `public/og/armstrong-st-7577-og.jpg`
+- `public/og/balfour-ave-1263-og.jpg`
+- `public/og/blenheim-st-4741-og.jpg`
+- `public/og/bramwell-rd-1421-og.jpg`
+- `public/og/bramwell-rd-1430-og.jpg`
+- `public/og/burkehill-rd-4129-og.jpg`
+- `public/og/chartwell-dr-1335-og.jpg`
+- `public/og/crestline-rd-1095-og.jpg`
+- `public/og/esplanade-ave-1029-og.jpg`
+- `public/og/fairbrook-cres-8500-og.jpg`
+- `public/og/fairfax-cres-8531-og.jpg`
+- `public/og/gibbons-dr-6780-og.jpg`
+- `public/og/gilston-rd-1112-og.jpg`
+- `public/og/groveland-road-928-og.jpg`
+- `public/og/howe-st-1480-og.jpg`
+- `public/og/king-georges-way-815-og.jpg`
+- `public/og/king-georges-way-830-og.jpg`
+- `public/og/lyon-rd-6420-og.jpg`
+- `public/og/mathers-ave-2495-og.jpg`
+- `public/og/w-28th-ave-1528-og.jpg`
+- `public/og/w-61st-ave-2077-og.jpg`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-1.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-2.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-3.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-5.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-6.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-7.avif`
+- `public/projects-imgs/Not shown/27th_ave_13560/27th-ave-13560-surrey-8.avif`
+- `public/projects-imgs/Not shown/alberni_st_1568/alberni-st-1568-4001-vancouver-1.avif`
+- `public/projects-imgs/Not shown/alberni_st_1568/alberni-st-1568-4001-vancouver-2.avif`
+- `public/projects-imgs/Not shown/alberni_st_1568/alberni-st-1568-4001-vancouver-4.avif`
+- `public/projects-imgs/Not shown/alberni_st_1568/alberni-st-1568-4001-vancouver-5.avif`
+- `public/projects-imgs/Not shown/angus_dr_8083/angus-dr-8083-vancouver-1.avif`
+- `public/projects-imgs/Not shown/angus_dr_8083/angus-dr-8083-vancouver-2.avif`
+- `public/projects-imgs/Not shown/angus_dr_8083/angus-dr-8083-vancouver-4.avif`
+- `public/projects-imgs/Not shown/angus_dr_8083/angus-dr-8083-vancouver-5.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-1.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-10.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-2.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-3.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-4.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-5.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-7.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-8.avif`
+- `public/projects-imgs/Not shown/armstrong_st_7577/armstrong-st-7577-richmond-9.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-1.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-2.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-3.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-5.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-6.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-7.avif`
+- `public/projects-imgs/Not shown/balfour_ave_1263/balfour-ave-1263-vancouver-8.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-1.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-2.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-3.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-5.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-6.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-7.avif`
+- `public/projects-imgs/Not shown/blenheim_st_4741/blenheim-st-4741-vancouver-8.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1421/bramwell-rd-1421-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/bramwell_rd_1430/bramwell-rd-1430-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/chartwell_dr_1335/chartwell-dr-1335-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/crestline_rd_1095/crestline-rd-1095-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/crestline_rd_1095/crestline-rd-1095-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/crestline_rd_1095/crestline-rd-1095-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/crestline_rd_1095/crestline-rd-1095-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/esplanada_ave_1029/esplanade-ave-1029-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-1.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-2.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-3.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-4.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-6.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-7.avif`
+- `public/projects-imgs/Not shown/fairbrook_cres_8500/fairbrook-cres-8500-richmond-8.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-1.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-10.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-11.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-2.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-3.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-4.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-5.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-6.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-8.avif`
+- `public/projects-imgs/Not shown/fairfax_cres_8531/fairfax-cres-8531-richmond-9.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-1.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-2.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-3.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-4.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-6.avif`
+- `public/projects-imgs/Not shown/gibbons_dr_6780/gibbons-dr-6780-richmond-7.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/gilston_rd_1112/gilston-rd-1112-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/groveland_road_928/groveland-road-928-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/howe-st-1480/howe-st-1480-vancouver-1.avif`
+- `public/projects-imgs/Not shown/howe-st-1480/howe-st-1480-vancouver-2.avif`
+- `public/projects-imgs/Not shown/howe-st-1480/howe-st-1480-vancouver-4.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-5.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/king_georges_way_815/king-georges-way-815-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-8.avif`
+- `public/projects-imgs/Not shown/king_georges_way_830/king-georges-way-830-west-vancouver-9.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-1.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-2.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-4.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-5.avif`
+- `public/projects-imgs/Not shown/lyon-rd-6420/lyon-rd-6420-delta-6.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-1.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-2.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-3.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-4.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-6.avif`
+- `public/projects-imgs/Not shown/mathers_ave_2495/mathers-ave-2495-west-vancouver-7.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-1.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-2.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-3.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-5.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-6.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-7.avif`
+- `public/projects-imgs/Not shown/w26_residence/w26-residence-8.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-1.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-2.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-3.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-4.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-6.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-7.avif`
+- `public/projects-imgs/Not shown/w_28th_ave_1528/w-28th-ave-1528-vancouver-8.avif`
+- `public/projects-imgs/Not shown/w_61st_ave_2077/w-61st-ave-2077-vancouver-1.avif`
+- `public/projects-imgs/Not shown/w_61st_ave_2077/w-61st-ave-2077-vancouver-2.avif`
+- `public/projects-imgs/Not shown/w_61st_ave_2077/w-61st-ave-2077-vancouver-4.avif`
+- `public/projects-imgs/Not shown/w_61st_ave_2077/w-61st-ave-2077-vancouver-5.avif`
