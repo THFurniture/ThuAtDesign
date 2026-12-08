@@ -47,7 +47,7 @@ export function HomePage() {
           />
         </div>
         <div className="book-feature">
-          <img src="/book.jpeg" alt="Cover of Vancouver Signature Interiors" />
+          <img src="/images/home/book.jpeg" alt="Cover of Vancouver Signature Interiors" />
           <div>
             <p className="section-index">PUBLICATION</p>
             <h3>Vancouver Signature Interiors</h3>
