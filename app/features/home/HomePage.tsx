@@ -1,3 +1,4 @@
+import { imageAttributes } from "../../image-attributes";
 const companies = [
   { name: "The One Home Staging", url: "https://www.theonestaging.com/", detail: "Transforms vacant properties into inviting, memorable homes through carefully selected furnishings, art and finishing details." },
   { name: "TH Furniture", url: "https://www.thufurniture.ca/", detail: "Extends Thu’s design perspective into the pieces we live with every day: character, function and a refined finish." },
@@ -15,7 +16,7 @@ export function HomePage() {
     </header>
     <main id="top">
       <section className="hero" aria-label="THU AT DESIGN">
-        <div className="hero-image" role="img" aria-label="Warm contemporary interior with sculptural furniture" />
+        <img {...imageAttributes("/images/home/hero-image.webp")} className="hero-image" src="/images/home/hero-image.webp" alt="Warm contemporary interior with sculptural furniture" fetchPriority="high" />
         <div className="hero-overlay" />
         <div className="hero-content"><p className="eyebrow">A world of considered design</p><h1>THU AT<br />DESIGN</h1><p className="hero-description">Spaces, objects and experiences shaped by an enduring appreciation for beauty.</p></div>
       </section>
@@ -44,11 +45,12 @@ export function HomePage() {
             title="Thu Watson on design and interiors"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerPolicy="strict-origin-when-cross-origin"
+            loading="lazy"
             allowFullScreen
           />
         </div>
         <div className="book-feature">
-          <img src="/images/home/book.jpeg" alt="Cover of Vancouver Signature Interiors" />
+          <img {...imageAttributes("/images/home/book.webp", "(max-width: 640px) 250px, 260px")} loading="lazy" src="/images/home/book.webp" alt="Cover of Vancouver Signature Interiors" />
           <div>
             <p className="section-index">PUBLICATION</p>
             <h3>Vancouver Signature Interiors</h3>
