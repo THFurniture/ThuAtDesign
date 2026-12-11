@@ -1,6 +1,7 @@
 const companies = [
   { name: "The One Home Staging", url: "https://www.theonestaging.com/", detail: "Transforms vacant properties into inviting, memorable homes through carefully selected furnishings, art and finishing details." },
   { name: "TH Furniture", url: "https://www.thufurniture.ca/", detail: "Extends Thu’s design perspective into the pieces we live with every day: character, function and a refined finish." },
+  { name: "Thu Edition", url: "https://www.thufinefurniture.ca", detail: "A collection of furniture rooted in classic forms, with distinctive upholstery and options to make each piece your own." },
   { name: "THU Luxury Homes", url: "https://www.thuluxuryhomes.ca/", detail: "Reflects Thu’s vision for exceptional living, where design, comfort and lasting appeal come together." },
   { name: "THU Design Projects", url: "https://www.thudesignprojects.ca/", detail: "A creative space for interiors shaped around the people who use them, brought to life through thoughtful choices in furniture, materials and detail." },
   { name: "Happy Wall Gallery", url: "https://www.happywallgallery.ca/", detail: "Celebrates the power of art to change how a space feels, bringing personality, colour and a sense of discovery to the walls around us." },
@@ -28,7 +29,7 @@ export function HomePage() {
         </div>
       </section>
       <section id="companies" className="content-section companies-section">
-        <div className="companies-heading"><div><p className="section-index">02 / THE COMPANIES</p><h2>A creative world.</h2></div><p className="section-lede">Five ventures connected by one point of view: design that feels personal, refined and lasting.</p></div>
+        <div className="companies-heading"><div><p className="section-index">02 / THE COMPANIES</p><h2>A creative world.</h2></div><p className="section-lede">Our ventures share a point of view: design that feels personal, refined and lasting.</p></div>
         <div className="company-list">{companies.map((company) => <a className="company-row" href={company.url} target="_blank" rel="noreferrer" key={company.name}><h3>{company.name}</h3><p>{company.detail}</p></a>)}</div>
       </section>
       <section className="closing-section"><p className="eyebrow">THU AT DESIGN</p><h2>Design is in<br />the details.</h2><span className="closing-line" aria-hidden="true" /></section>
